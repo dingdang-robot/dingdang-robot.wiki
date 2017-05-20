@@ -1,5 +1,9 @@
 ## 配置
 
+### 配置文件
+
+配置文件位于 /home/pi/.dingdang/profile.yml 下。每次修改，需重启叮当生效。
+
 ``` yml
 robot_name: 'DINGDANG'  # 必须使用大写
 robot_name_cn: '叮当'
@@ -81,3 +85,26 @@ camera:
 
 # 在这里放第三方插件的配置
 # https://github.com/wzpan/dingdang-contrib
+```
+
+### 修改唤醒词
+
+* 在配置文件中修改 `robot_name` 和 `robot_name_cn` 配置项；
+* 编写一个 keyword.txt 文件，包含至少两个名字的全拼：
+
+```
+DINGDANG
+ROBOT
+```
+
+其中 `ROBOT` 替换为你需要的机器人名字的全拼。
+
+* 到 [lmtool](http://www.speech.cs.cmu.edu/tools/lmtool-new.html) 里上传你刚刚创建的 keyword.txt 并编译成模型。
+* 把得到的 `.dic` 文件和 `.lm` 文件分别重命名为 `dictionary` 和 `languagemodel`，替换 /home/pi/.dingdang/vocabularies/pocketsphinx-vocabulary/keyword 下的同名文件。
+* 重新运行 dingdang ，看看新的唤醒词灵敏度如何。如果不理想，换成别的唤醒词。
+
+### 网易邮箱说明
+
+如果使用网易邮箱服务，需要访问如下页面，允许使用第三方客户端收发邮件：
+
+http://config.mail.163.com/settings/imap/index.jsp?uid=账户名@163.com
