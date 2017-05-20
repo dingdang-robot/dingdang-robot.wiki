@@ -3,6 +3,7 @@
 ## Table of Contents
 
 * [配置文件](#配置文件)
+* [配置麦克风](#配置麦克风)
 * [修改唤醒词](#修改唤醒词)
 * [优化百度语音识别准确度](#优化百度语音识别准确度)
 * [网易邮箱说明](#网易邮箱说明)
@@ -94,7 +95,36 @@ camera:
 # https://github.com/wzpan/dingdang-contrib
 ```
 
-### 修改唤醒词
+## 配置麦克风
+
+``` sh
+sudo cp /etc/modprobe.d/alsa-base.conf /etc/modprobe.d/alsa-base-back.conf
+sudo emacs /etc/modprobe.d/alsa-base.conf
+```
+
+将 `snd-usb-audio` 一行改为
+
+```
+options snd-usb-audio index=0
+```
+
+之后重启 Raspberry Pi 。
+
+完成后可以测试下命令行录音和播放，看看是否能正常工作。
+
+录音：
+
+``` sh
+arecord -d 3 temp.wav
+```
+
+回放录音：
+
+``` sh
+aplay temp.wav
+```
+
+## 修改唤醒词
 
 * 在配置文件中修改 `robot_name` 和 `robot_name_cn` 配置项；
 * 编写一个 keyword.txt 文件，包含至少两个名字的全拼：
