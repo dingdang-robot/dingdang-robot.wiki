@@ -107,4 +107,4 @@ ROBOT
 
 如果使用网易邮箱服务，需要访问如下页面，允许使用第三方客户端收发邮件：
 
-http://config.mail.163.com/settings/imap/index.jsp?uid=账户名@163.com
+http://config.mail.163.com/settings/imap/index.jsp?uid=你的邮箱地址
