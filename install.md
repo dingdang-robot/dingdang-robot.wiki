@@ -21,8 +21,165 @@
 gzip -d dingdang-*.gzip
 ```
 
-最后参考 [安装 Raspbian 镜像](https://www.raspberrypi.org/documentation/installation/) 的方法刷入镜像到内存卡中。
+准备一张 Micro-SD 卡，如果你的 SD 卡里头有其他数据，应该先做好备份。然后插入读卡器，准备用 PC 将其格式化。Linux 下可以使用 [GParted](http://gparted.org/) 格式化工具，右键点击 SD 卡的每个区，选择 Unmount 并 Delete 。最后 Apply All Operations 完成格式化。
+
+接下来准备将镜像刷入你的 Micro-SD 卡中，先通过如下命令获取 SD 卡的盘符。
+
+``` sh
+sudo fdisk -l
+```
+
+例如，假如你看到你的 SD 卡对应盘符为 `/dev/sdz`, 那么使用如下命令将镜像刷入 SD 卡：
+
+``` sh
+sudo dd if=dingdang-*.img of=/dev/sdz bs=2M  # sdc 应替换为你的 SD 卡的实际盘符！
+```
+
+完成后，取出 SD 卡，插入 Raspberry Pi 看看能否点亮。
 
 ## 手动安装
 
-coming soon
+使用镜像安装叮当是一种更为省事的选择。不过，如果你希望从头开始搭建叮当的环境，或者自己已经搭建了 Raspbian 下的各种环境，不想为了叮当而重新搭建一遍，那么可以选择使用手动安装的方式。
+
+### 安装 Raspbian 
+
+使用上面介绍的类似方式，到 http://downloads.raspberrypi.org/raspbian_latest 下载最新的 Raspbian 系统，刷入 SD 卡中。
+
+### 配置 Raspbian
+
+进入 Raspbian 配置
+
+``` sh
+sudo raspi-config
+```
+
+然后在高级选项中，开启 `Expand Filesystem` 选项。重启 Raspberry Pi使之生效 。
+
+国内的小伙伴建议 [换用 apt 镜像源](https://segmentfault.com/a/1190000000503041) 。
+
+执行如下命令，更新系统，并安装若干工具：
+
+``` sh
+sudo apt-get update
+sudo apt-get upgrade --yes
+sudo apt-get install emacs git-core python-dev python-pip bison libasound2-dev libportaudio-dev python-pyaudio python-pymad --yes
+```
+
+之后[配置下你的麦克风和音响](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E9%BA%A6%E5%85%8B%E9%A3%8E)确保能正常工作。
+
+### 安装叮当
+
+把 dingdang-robot 项目拉取下来，并安装必须的 pypi 库：
+
+``` sh
+git clone https://github.com/wzpan/dingdang-robot.git dingdang
+sudo pip install --upgrade setuptools
+sudo pip install -r dingdang/client/requirements.txt
+```
+
+接下来创建一个 .dingdang 目录，该目录用于维护你的个人数据：
+
+``` sh
+mkdir ~/.dingdang
+```
+
+将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 ~/.dingdang/profile.xml 。
+
+### 安装离线STT引擎
+
+PocketSphinx 是叮当所使用的离线STT引擎，用于离线唤醒。要使用它总共需要安装如下一些程序：
+
+* sphinxbase & pocketsphinx
+* CMUCLMTK
+* MIT Language Modeling Toolkit
+* m2m-aligner
+* Phonetisaurus
+
+#### 安装 Sphinxbase/Pocketsphinx
+
+```
+wget http://downloads.sourceforge.net/project/cmusphinx/sphinxbase/0.8/sphinxbase-0.8.tar.gz
+tar -zxvf sphinxbase-0.8.tar.gz
+cd ~/sphinxbase-0.8/
+./configure --enable-fixed
+make
+sudo make install
+wget http://downloads.sourceforge.net/project/cmusphinx/pocketsphinx/0.8/pocketsphinx-0.8.tar.gz
+tar -zxvf pocketsphinx-0.8.tar.gz
+cd ~/pocketsphinx-0.8/
+./configure
+make
+sudo make install
+```
+
+#### 安装 CMUCLMTK
+
+``` sh
+sudo apt-get install subversion autoconf libtool automake gfortran g++ --yes
+svn co https://svn.code.sf.net/p/cmusphinx/code/trunk/cmuclmtk/
+cd cmuclmtk/
+./autogen.sh && make && sudo make install
+cd ..
+```
+
+#### 安装 Phonetisaurus， m2m-aligner 以及 MITLM
+
+先下载源码：
+
+``` sh
+wget https://github.com/mitlm/mitlm/releases/download/v0.4.1/mitlm_0.4.1.tar.gz
+wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/m2m-aligner/m2m-aligner-1.2.tar.gz
+wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/phonetisaurus/is2013-conversion.tgz
+```
+
+解压：
+
+``` sh
+tar -xvf m2m-aligner-1.2.tar.gz
+tar -xvf is2013-conversion.tgz
+tar -xvf mitlm-0.4.1.tar.gz
+```
+
+编译安装 M2M：
+
+``` sh
+cd m2m-aligner-1.2/
+sudo make
+sudo cp ~/m2m-aligner-1.2/m2m-aligner /usr/local/bin/m2m-aligner
+```
+
+编译安装 MITLMT：
+
+``` sh
+cd mitlm-0.4.1/
+sudo ./configure
+sudo make install
+```
+
+编译安装 Phonetisaurus：
+
+```
+cd is2013-conversion/phonetisaurus/src
+sudo make
+sudo cp ~/phonetisaurus-0.7.8/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
+```
+
+然后需要下载已编译好的 Phonetisaurus FST 模型以及叮当内置的词汇模型：
+
+* g014b2b.zip：coming soon 下载完后放在 HOME 目录下执行 `unzip` 命令解压。
+* vocabularies.zip：coming soon 下载完后放在 ~/.dingdang/ 目录下执行 `unzip` 命令解压。
+
+注意如果你是在另外一台机上下载这两个文件，你可能需要使用 [fstp]() 命令来发送文件至叮当的主机上。
+
+### 配置叮当
+
+根据你的实际情况和需求[配置叮当](https://github.com/wzpan/dingdang-robot/wiki/configuration) 。
+
+### 运行叮当
+
+最后，运行叮当，看看有没有什么提示缺少什么库，根据提示安装一下即可。
+
+``` python
+cd dingdang
+python dingdang.py
+```
