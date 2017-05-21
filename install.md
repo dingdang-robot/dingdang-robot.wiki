@@ -169,7 +169,7 @@ sudo cp ~/phonetisaurus-0.7.8/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
 * g014b2b.zip：coming soon 下载完后放在 HOME 目录下执行 `unzip` 命令解压。
 * vocabularies.zip：coming soon 下载完后放在 ~/.dingdang/ 目录下执行 `unzip` 命令解压。
 
-注意如果你是在另外一台机上下载这两个文件，你可能需要使用 [fstp]() 命令来发送文件至叮当的主机上。
+注意如果你是在另外一台机上下载这两个文件，你可能需要使用 [fstp](http://www.cnblogs.com/chen1987lei/archive/2010/11/26/1888391.html) 命令来发送文件至叮当的主机上。
 
 ### 配置叮当
 
