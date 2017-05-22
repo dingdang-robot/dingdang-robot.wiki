@@ -3,10 +3,11 @@
 有些视频实际上只有音频（因为视频没啥好看的）。
 
 * 首页Demo：http://v.youku.com/v_show/id_XMjc3Nzg5ODM0MA==.html
-* 官方插件：http://v.youku.com/v_show/id_XMjc3Nzk3ODI2OA==.html
-* 接入图灵：http://v.youku.com/v_show/id_XMjc3Nzk1MjUwOA==.html
-* 长内容自动发微信：http://v.youku.com/v_show/id_XMjc3Nzk4MzAwNA==.html
-* 音乐播放：http://v.youku.com/v_show/id_XMjc3Nzk4NTk5Ng==.html
-* 倒计时拍照：coming soon
+* 询问时间和未读邮件：http://onmw7y6f4.bkt.clouddn.com/%E5%AE%98%E6%96%B9%E6%8F%92%E4%BB%B6.mp3
+* 接入图灵：http://onmw7y6f4.bkt.clouddn.com/%E6%8E%A5%E5%85%A5%E5%9B%BE%E7%81%B5.mp3
+* 长内容自动发微信：http://onmw7y6f4.bkt.clouddn.com/%E9%95%BF%E5%86%85%E5%AE%B9%E5%8F%91%E5%BE%AE%E4%BF%A1.mp3
+* 音乐播放：http://onmw7y6f4.bkt.clouddn.com/%E6%92%AD%E6%94%BE%E9%9F%B3%E4%B9%90.mp3
+* 倒计时拍照：http://v.youku.com/v_show/id_XMjc3OTc0MDczMg==.html?spm=a2h3j.8428770.3416059.1
+* 使用微信控制机器人：http://v.youku.com/v_show/id_XMjc3OTcyOTE1Mg==.html?spm=a2h3j.8428770.3416059.1
 
 如果您有更酷的演示视频，欢迎邮件告知我，添加进这个列表中。
