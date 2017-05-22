@@ -22,6 +22,9 @@ timezone: HKT
 # 是否接入微信
 wechat: true
 
+# 当有邮件时，是否朗读邮件标题
+read_email_title: true
+
 # 当内容过长（> 200个字）时，是否继续朗读
 # true：读
 # false：改为发送内容
