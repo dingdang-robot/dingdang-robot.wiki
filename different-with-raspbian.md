@@ -51,7 +51,6 @@ Python 依赖的若干程序：
 * libasound2-dev
 * libportaudio-dev
 * python-pyaudio
-* python-mad
 
 以及编译用的软件：
 
