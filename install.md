@@ -177,7 +177,7 @@ sudo cp ~/phonetisaurus-0.7.8/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
 
 ### 运行叮当
 
-最后，运行叮当，看看有没有什么提示缺少什么库，根据提示安装一下即可。
+最后，运行叮当，看看有没有提示缺少什么库，根据提示安装一下即可。
 
 ``` python
 cd dingdang
