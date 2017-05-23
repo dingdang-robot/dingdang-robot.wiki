@@ -97,6 +97,14 @@ PocketSphinx 是叮当所使用的离线STT引擎，用于离线唤醒。要使�
 
 #### 安装 Sphinxbase/Pocketsphinx
 
+Jessie 已经包含了 PocketSphinx 的源，可以先装预编译的版本：
+
+``` sh
+sudo apt-get install pocketsphinx
+```
+
+预编译的版本包含了 hmm 库 `pocketsphinx-hmm-en-hub4wsj` ，省去自己编译的麻烦。但这个版本没有包含 Python 的接口，所以还得拉源码构建一次。
+
 ```
 wget http://downloads.sourceforge.net/project/cmusphinx/sphinxbase/0.8/sphinxbase-0.8.tar.gz
 tar -zxvf sphinxbase-0.8.tar.gz
