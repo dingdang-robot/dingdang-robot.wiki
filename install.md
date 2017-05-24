@@ -29,13 +29,25 @@ gzip -d dingdang-*.gzip
 sudo fdisk -l
 ```
 
-例如，假如你看到你的 SD 卡对应盘符为 `/dev/sdz`, 那么使用如下命令将镜像刷入 SD 卡：
+例如，假如你看到你的 SD 卡对应盘符为 `/dev/sdX`, 那么使用如下命令将镜像刷入 SD 卡：
 
 ``` sh
-sudo dd if=dingdang-*.img of=/dev/sdz bs=2M  # sdc 应替换为你的 SD 卡的实际盘符！
+dd if=dingdang-*.img of=/dev/sdX bs=2M # 注意 sdX 应该替换成你实际的SD卡盘符，
+                                       # 可用 fdisk -l 查看
 ```
 
+刷镜像的过程不会有任何进度提示，但不是卡死。如果想知道进度，可以另外开一个窗口执行：
+
+``` sh
+watch -n 5 pkill -USR1 ^dd$  # 可能会需要root权限
+```
+
+然后回去看 **原来** 的那个终端就会每5秒打印一次进度信息。
+
+
 完成后，取出 SD 卡，插入 Raspberry Pi 看看能否点亮。
+
+然后查看 [安装后续](#安装后续) 。
 
 ## 手动安装
 
@@ -199,5 +211,24 @@ sudo cp ~/phonetisaurus-0.7.8/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
 
 ``` python
 cd dingdang
+python dingdang.py
+```
+
+然后查看 [安装后续](#安装后续)。
+
+## 安装后续
+
+1. 先终端执行 `raspi-config` 进入树莓派命令，进入高级设置，开启 Expand File System，扩展您的 Micro-SD 卡空间（否则刷完只有 8G 容量）。
+2. 参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节，完成配置。
+3. 进入 dingdang 的目录，更新一下 dingdang ：
+
+``` sh
+cd ~/dingdang
+git pull
+```
+
+4. 运行叮当：
+
+``` sh
 python dingdang.py
 ```
