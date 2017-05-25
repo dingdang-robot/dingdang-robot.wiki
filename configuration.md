@@ -3,7 +3,7 @@
 ## Table of Contents
 
 * [配置文件](#配置文件)
-* [配置麦克风](#配置麦克风)
+* [配置USB麦克风](#配置USB麦克风)
 * [修改唤醒词](#修改唤醒词)
 * [优化百度语音识别准确度](#优化百度语音识别准确度)
 * [网易邮箱说明](#网易邮箱说明)
@@ -98,7 +98,7 @@ camera:
 # https://github.com/wzpan/dingdang-contrib
 ```
 
-## 配置麦克风
+## 配置USB麦克风
 
 ``` sh
 sudo cp /etc/modprobe.d/alsa-base.conf /etc/modprobe.d/alsa-base-back.conf
