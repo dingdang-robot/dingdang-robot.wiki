@@ -96,7 +96,7 @@ sudo pip install -r dingdang/client/requirements.txt
 mkdir ~/.dingdang
 ```
 
-将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 ~/.dingdang/profile.xml 。
+将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 ~/.dingdang/profile.yml 。
 
 ### 安装离线STT引擎
 
