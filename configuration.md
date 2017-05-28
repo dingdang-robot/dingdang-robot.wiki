@@ -101,14 +101,22 @@ camera:
 ## 配置USB麦克风
 
 ``` sh
-sudo cp /etc/modprobe.d/alsa-base.conf /etc/modprobe.d/alsa-base-back.conf
-sudo emacs /etc/modprobe.d/alsa-base.conf
+sudo cp /usr/share/alsa/alsa.conf /usr/share/alsa/alsa-back.conf
+sudo emacs /usr/share/alsa/alsa.conf
 ```
 
-将 `snd-usb-audio` 一行改为
+找到如下的内容：
 
 ```
-options snd-usb-audio index=0
+defaults.ctl.card 0
+defaults.pcm.card 0
+```
+
+改成：
+
+```
+defaults.ctl.card 1
+defaults.pcm.card 1
 ```
 
 之后重启 Raspberry Pi 。
