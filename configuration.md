@@ -135,6 +135,8 @@ arecord -d 3 temp.wav
 aplay temp.wav
 ```
 
+如果还有问题，可以参见 [Unable to set default input and output audio device on Raspberry jessie](https://raspberrypi.stackexchange.com/questions/39928/unable-to-set-default-input-and-output-audio-device-on-raspberry-jessie)
+
 ## 修改唤醒词
 
 * 在配置文件中修改 `robot_name` 和 `robot_name_cn` 配置项；
