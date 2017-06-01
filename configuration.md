@@ -69,6 +69,7 @@ tuling:
 
 # 邮箱
 email:
+    enable: true
     address: '你的邮箱地址'
     password: '你的邮箱密码'  # 如果是网易邮箱，须填写应用授权密码而不是登录密码！
     smtp_server: 'smtp.163.com'
