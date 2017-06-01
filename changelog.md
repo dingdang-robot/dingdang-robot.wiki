@@ -4,6 +4,7 @@
 
 镜像安装方法请参见：[镜像安装](https://github.com/wzpan/dingdang-robot/wiki/install#%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
 
+感谢PHP开发者帮忙上传镜像！
 
 |  版本  |  对应镜像  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
