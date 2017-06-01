@@ -7,4 +7,4 @@
 
 |  版本  |  对应镜像  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/0.1.0) | [dingdang-2017-5-20.img.gz](https://share.weiyun.com/a1945f04f1a6cc0090835ac0847100a6) | 4844ddbd62f509b063f9ae79404afcb9 | 首次发布 |
+| [0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/0.1.0) | [dingdang-2017-5-20.img.gz](http://pan.baidu.com/s/1nuTMfax) 密码 vuby | 4844ddbd62f509b063f9ae79404afcb9 | 首次发布 |
