@@ -166,7 +166,7 @@ ROBOT
 
 * 到 https://snowboy.kitt.ai/ ，训练你自己的模型；
 * 下载模型并上传到树莓派中；
-* 修改 profile.yml 中 `snowboy-stt` 的 `model` 的路径为你训练好的模型的路径。
+* 修改 profile.yml 中 `snowboy` 的 `model` 的路径为你训练好的模型的路径。
 
 ## 优化百度语音识别准确度
 
