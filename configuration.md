@@ -146,6 +146,8 @@ aplay temp.wav
 
 ## 修改唤醒词
 
+### 如果使用 PocketSphinx
+
 * 在配置文件中修改 `robot_name` 和 `robot_name_cn` 配置项；
 * 编写一个 keyword.txt 文件，包含至少两个名字的全拼：
 
@@ -159,6 +161,12 @@ ROBOT
 * 到 [lmtool](http://www.speech.cs.cmu.edu/tools/lmtool-new.html) 里上传你刚刚创建的 keyword.txt 并编译成模型。
 * 把得到的 `.dic` 文件和 `.lm` 文件分别重命名为 `dictionary` 和 `languagemodel`，替换 /home/pi/.dingdang/vocabularies/pocketsphinx-vocabulary/keyword 下的同名文件。
 * 重新运行 dingdang ，看看新的唤醒词灵敏度如何。如果不理想，换成别的唤醒词。
+
+### 如果使用 snowboy
+
+* 到 https://snowboy.kitt.ai/ ，训练你自己的模型；
+* 下载模型并上传到树莓派中；
+* 修改 profile.yml 中 `snowboy-stt` 的 `model` 的路径为你训练好的模型的路径。
 
 ## 优化百度语音识别准确度
 
