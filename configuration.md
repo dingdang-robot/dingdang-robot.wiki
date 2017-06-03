@@ -61,6 +61,12 @@ pocketsphinx:
     fst_model: '/home/pi/g014b2b/g014b2b.fst'                              
     hmm_dir: '/usr/share/pocketsphinx/model/hmm/en_US/hub4wsj_sc_8k' #optional
 
+# snowboy 唤醒SST引擎（可选）
+# https://snowboy.kitt.ai/dashboard
+snowboy:
+    model: '/home/pi/projects/dingdang/client/snowboy/dingdangdingdang.pmdl'  # 唤醒词模型
+    sensitivity: "0.5"  # 敏感度
+
 # 聊天机器人
 # http://www.tuling123.com
 robot: tuling
