@@ -75,7 +75,7 @@ sudo raspi-config
 ``` sh
 sudo apt-get update
 sudo apt-get upgrade --yes
-sudo apt-get install emacs git-core python-dev python-pip bison libasound2-dev libportaudio-dev python-pyaudio python-pymad --yes
+sudo apt-get install emacs git-core python-dev python-pip bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad --yes
 ```
 
 之后[配置下你的麦克风和音响](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E9%BA%A6%E5%85%8B%E9%A3%8E)确保能正常工作。
@@ -98,7 +98,7 @@ mkdir ~/.dingdang
 
 将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 ~/.dingdang/profile.yml 。
 
-### 安装离线STT引擎
+### 安装 PocketSphinx 离线STT引擎
 
 PocketSphinx 是叮当所使用的离线STT引擎，用于离线唤醒。要使用它总共需要安装如下一些程序：
 
