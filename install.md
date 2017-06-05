@@ -228,7 +228,15 @@ cd ~/dingdang
 git pull
 ```
 
-4. 运行叮当：
+4. 如果安装了第三方插件 dingdang-contrib，进入 .dingdang/contrib，更新下第三方插件：
+
+``` sh
+cd ~/.dingdang/contrib
+git pull
+pip install --upgrade -r requirements.txt
+```
+
+5. 运行叮当：
 
 ``` sh
 python dingdang.py
