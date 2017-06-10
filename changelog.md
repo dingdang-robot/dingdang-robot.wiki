@@ -16,7 +16,7 @@
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [dingdang-2017-6-11.img.gz](#) 上传中 | [0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.4) | e5ed37d2fea0c591496476c01fd1e7b4 | - |
+| [dingdang-2017-6-11.img.gz](#) 上传中 | [0.1.4](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.4) | e5ed37d2fea0c591496476c01fd1e7b4 | - |
 
 ## dingdang-2017-5-20.img
 
