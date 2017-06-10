@@ -4,8 +4,26 @@
 
 镜像安装方法请参见：[镜像安装](https://github.com/wzpan/dingdang-robot/wiki/install#%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
 
-感谢PHP开发者帮忙上传镜像！
+## dingdang-2017-6-11.img
 
-|  版本  |  对应镜像  | md5 值 | 说明 |
+- 大幅提升响应速度；
+- 新增 SendQR 和天气插件；
+- 新增 snowboy 离线唤醒引擎；
+- 新增带 `[control]` 标题的邮件识别，支持邮件远程控制叮当；
+- 新增带 `[echo]` 标题的邮件识别，直接阅读标题；
+- 合成语音播放问题修复；
+- 邮件新增 `enable` 开关，允许关闭邮件功能。
+
+|  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/0.1.0) | [dingdang-2017-5-20.img.gz](http://pan.baidu.com/s/1nuTMfax) 密码 vuby | 4844ddbd62f509b063f9ae79404afcb9 | 首次发布 |
+| [dingdang-2017-6-11.img.gz](#) 上传中 | [0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.4) | e5ed37d2fea0c591496476c01fd1e7b4 | - |
+
+## dingdang-2017-5-20.img
+
+- First release
+- 感谢PHP开发者帮忙上传镜像！
+
+|  镜像  |  对应版本  | md5 值 | 说明 |
+| ------ | --------- | ---- |  ---- |
+| [dingdang-2017-5-20.img.gz](http://pan.baidu.com/s/1nuTMfax) 密码 vuby| [0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/0.1.0) | 4844ddbd62f509b063f9ae79404afcb9 | 首次发布 |
+
