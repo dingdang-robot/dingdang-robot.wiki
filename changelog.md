@@ -18,7 +18,7 @@
 | ------ | --------- | ---- |  ---- |
 | [dingdang-2017-6-11.img.gz](https://share.weiyun.com/3403a509fd64369dd6895679c626a3cb) | [0.1.4](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.4) | e5ed37d2fea0c591496476c01fd1e7b4 | - |
 
-## <del>dingdang-2017-5-20.img</del>
+## <del>dingdang-2017-5-20.img（已过时）</del>
 
 - First release
 - 感谢PHP开发者帮忙上传镜像！
