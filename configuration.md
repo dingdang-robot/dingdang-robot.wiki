@@ -239,3 +239,5 @@ ln -s /home/pi/.asoundrc /root/.asoundrc
 python /home/pi/dingdang/dingdang.py
 exit 0
 ``` 
+
+启动后如需登录微信，可以叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码即可。
