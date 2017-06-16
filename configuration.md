@@ -7,6 +7,7 @@
 * [修改唤醒词](#修改唤醒词)
 * [优化百度语音识别准确度](#优化百度语音识别准确度)
 * [网易邮箱说明](#网易邮箱说明)
+* [开机启动](#开机启动)
 
 ## 配置文件
 
@@ -209,3 +210,32 @@ ROBOT
 如果使用网易邮箱服务，需要访问如下页面，允许使用第三方客户端收发邮件：
 
 http://config.mail.163.com/settings/imap/index.jsp?uid=你的邮箱地址
+
+## 开机启动
+
+如果希望开机启动叮当，可以这么做：
+
+1. 创建 /home/pi/.dingdang 到 /root/.dingdang 的软链接：
+
+``` sh
+ln -s /home/pi/.dingdang /root/.dingdang
+```
+
+2. 如果你配置了 /home/pi/.asoundrc，也创建一个到 /root/.dingdang 的软链接：
+
+``` sh
+ln -s /home/pi/.asoundrc /root/.asoundrc
+```
+
+3. 将叮当的执行命令加到 /etc/rc.local 里的 `exit 0` 之前：
+
+``` sh
+#!/bin/sh -e
+#
+# rc.local
+#
+#
+...
+python /home/pi/dingdang/dingdang.py
+exit 0
+``` 
