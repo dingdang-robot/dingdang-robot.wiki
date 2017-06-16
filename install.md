@@ -22,7 +22,9 @@
 gzip -d dingdang-*.gzip
 ```
 
-准备一张 Micro-SD 卡，如果你的 SD 卡里头有其他数据，应该先做好备份。然后插入读卡器，准备用 PC 将其格式化。Linux 下可以使用 [GParted](http://gparted.org/) 格式化工具，右键点击 SD 卡的每个区，选择 Unmount 并 Delete 。最后 Apply All Operations 完成格式化。
+最简单的镜像安装方式是使用 Etcher 来刷入 SD 卡。Etcher 下载地址：https://etcher.io/
+
+如果不想借助第三方工具，则可以使用 Linux 的 `dd` 命令来安装。准备一张 Micro-SD 卡，如果你的 SD 卡里头有其他数据，应该先做好备份。然后插入读卡器，准备用 PC 将其格式化。Linux 下可以使用 [GParted](http://gparted.org/) 格式化工具，右键点击 SD 卡的每个区，选择 Unmount 并 Delete 。最后 Apply All Operations 完成格式化。
 
 接下来准备将镜像刷入你的 Micro-SD 卡中，先通过如下命令获取 SD 卡的盘符。
 
