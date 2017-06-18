@@ -108,26 +108,116 @@ camera:
 
 ## 配置USB麦克风
 
+建议通过创建 ~/.asoundrc 文件来配置麦克风和音响。
+
+首先确保已接好麦克风和音响。
+
+### 获得声卡编号和设备编号
+
+之后查看当前已接入的所有录音设备：
+
 ``` sh
-sudo cp /usr/share/alsa/alsa.conf /usr/share/alsa/alsa-back.conf
-sudo emacs /usr/share/alsa/alsa.conf
+arecord -l
 ```
 
-找到如下的内容：
+得到的结果类似这样：
 
 ```
-defaults.ctl.card 0
-defaults.pcm.card 0
+pi@raspberrypi:~$ arecord -l
+**** List of CAPTURE Hardware Devices ****
+card 1: Set [C-Media USB Headphone Set], device 0: USB Audio [USB Audio]
+  Subdevices: 0/1
+  Subdevice #0: subdevice #0
+card 2: Device [USB PnP Sound Device], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
 ```
 
-改成：
+上面的结果说明当前接入了两个录音设备，选择你要使用的录音设备，并记下声卡编号（或名字）和设备编号。例如，我希望使用 USB PnP Sound Device 这个设备，则声卡编号为 2 （声卡名为 `Device`），设备编号为 0 。
+
+类似的方法获取音响的声卡编号和设备编号：
+
+``` sh
+aplay -l
+```
+
+结果类似这样：
 
 ```
-defaults.ctl.card 1
-defaults.pcm.card 1
+pi@raspberrypi:~$ aplay -l
+**** List of PLAYBACK Hardware Devices ****
+card 0: ALSA [bcm2835 ALSA], device 0: bcm2835 ALSA [bcm2835 ALSA]
+  Subdevices: 8/8
+  Subdevice #0: subdevice #0
+  Subdevice #1: subdevice #1
+  Subdevice #2: subdevice #2
+  Subdevice #3: subdevice #3
+  Subdevice #4: subdevice #4
+  Subdevice #5: subdevice #5
+  Subdevice #6: subdevice #6
+  Subdevice #7: subdevice #7
+card 0: ALSA [bcm2835 ALSA], device 1: bcm2835 ALSA [bcm2835 IEC958/HDMI]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 1: Set [C-Media USB Headphone Set], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 2: Device [USB PnP Sound Device], device 0: USB Audio [USB Audio]
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
 ```
 
-之后重启 Raspberry Pi 。
+上面的结果说明当前接入了三个播放设备，其中 card 0 是树莓派自带的声卡，如果您是使用 AUX 3.5 口外接的音响/或耳机，那么应该使用 card 0；card 1 和 card 2 则是其他的设备。记下您要使用的声卡编号和设备编号。
+
+### 配置 .asoundrc
+
+首先创建 ~/.asoundrc ：
+
+``` sh
+touch ~/.asoundrc
+```
+
+之后添加您选择的声卡编号和设备。这里举两种常见的配置。
+
+- 第一种：您使用的是一个自带音响和录音的组合设备（例如视频会议麦克风），那么只需设置 pcm 为该组合设备的编号即可。示例：
+
+```
+pcm.!default {
+        type plug slave {
+                pcm "hw:1,0"
+        }
+}
+
+ctl.!default {
+        type hw
+        card 1
+}
+```
+
+上面的 `hw:1,0` 表示使用 card 1，设备 0。即 C-Media USB Headphone Set 。如果配成 `hw:Set,0` ，效果相同（个人更推荐使用声卡名字）。
+
+- 第二种：您使用的是一个单独的 USB 麦克风，并直接通过树莓派的 AUX 3.5 口外接一个音响。那么可以参考如下配置：
+
+```
+pcm.!default {
+        type asym
+            playback.pcm {
+                type plug
+                slave.pcm "hw:0,0"
+            }
+            capture.pcm {
+                type plug
+                slave.pcm "hw:2,0"
+            }        
+}
+
+ctl.!default {
+        type hw
+        card 2
+}
+```
+
+由于播放设备（playback）和录音设备（capture）是独立的，所以需要各自配置。
 
 完成后可以测试下命令行录音和播放，看看是否能正常工作。
 
