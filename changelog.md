@@ -13,15 +13,16 @@
 - 新增带 `[echo]` 标题的邮件识别，直接阅读标题；
 - 合成语音播放问题修复；
 - 邮件新增 `enable` 开关，允许关闭邮件功能。
+- 感谢 @啄木鸟㊣ 帮忙上传镜像到百度云！
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [dingdang-2017-6-11.img.gz](https://share.weiyun.com/3403a509fd64369dd6895679c626a3cb) | [0.1.4](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.4) | e5ed37d2fea0c591496476c01fd1e7b4 | - |
+| [dingdang-2017-6-11.img.gz](https://share.weiyun.com/3403a509fd64369dd6895679c626a3cb) | [0.1.4](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.4) | e5ed37d2fea0c591496476c01fd1e7b4 | [备选百度云下载地址](http://pan.baidu.com/s/1boUNvXX) （密码：dwvo） |
 
 ## <del>dingdang-2017-5-20.img（已过时）</del>
 
 - First release
-- 感谢PHP开发者帮忙上传镜像！
+- 感谢 @PHP开发者 帮忙上传镜像！
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
