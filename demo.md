@@ -1,8 +1,8 @@
 # 演示视频
 
-下面是一些演示视频/音频。需要注意的是，叮当还处于活跃开发阶段，以下的一些演示效果和实际的效果可能存在一些出入。特别要指出的是，v0.12 版本开始性能有大幅提升，因此实际的性能表现会比Demo里的表现更好一些。
+下面是一些演示视频/音频。需要注意的是，叮当还处于活跃开发阶段，以下的一些演示效果和实际的效果可能存在一些出入。特别要指出的是，v0.12 版本开始性能有大幅提升，因此实际的性能表现会比部分Demo里的表现更好一些。
 
-* 首页Demo：http://v.youku.com/v_show/id_XMjc3Nzg5ODM0MA==.html
+* 首页Demo：http://www.miaopai.com/show/-yeEBNJlvrQ-UNZzaglxr2s9JQU8TZNy.htm
 * 询问时间和未读邮件：http://onmw7y6f4.bkt.clouddn.com/%E5%AE%98%E6%96%B9%E6%8F%92%E4%BB%B6.mp3
 * 接入图灵：http://onmw7y6f4.bkt.clouddn.com/%E6%8E%A5%E5%85%A5%E5%9B%BE%E7%81%B5.mp3
 * 长内容自动发微信：http://onmw7y6f4.bkt.clouddn.com/%E9%95%BF%E5%86%85%E5%AE%B9%E5%8F%91%E5%BE%AE%E4%BF%A1.mp3
