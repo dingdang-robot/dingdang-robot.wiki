@@ -110,7 +110,7 @@ camera:
 
 > 坚持住！配置麦克风和音响是新用户使用叮当过程中最容易卡住的环节。只要完成这一步，后面就没什么难题啦。
 
-建议通过创建 ~/.asoundrc 文件来配置麦克风和音响。
+建议通过 .asoundrc 文件来配置麦克风和音响。
 
 首先确保已接好麦克风和音响。
 
@@ -173,10 +173,10 @@ card 2: Device [USB PnP Sound Device], device 0: USB Audio [USB Audio]
 
 ### 配置 .asoundrc
 
-首先创建 ~/.asoundrc ：
+首先创建 /home/pi/.asoundrc ：
 
 ``` sh
-touch ~/.asoundrc
+touch /home/pi/.asoundrc
 ```
 
 之后添加您选择的声卡编号和设备。这里举两种常见的配置。
