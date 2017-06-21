@@ -65,7 +65,7 @@ pocketsphinx:
 # snowboy 唤醒SST引擎（可选）
 # https://snowboy.kitt.ai/dashboard
 snowboy:
-    model: '/home/pi/projects/dingdang/client/snowboy/dingdangdingdang.pmdl'  # 唤醒词模型
+    model: '/home/pi/dingdang/client/snowboy/dingdangdingdang.pmdl'  # 唤醒词模型
     sensitivity: "0.5"  # 敏感度
 
 # 聊天机器人
