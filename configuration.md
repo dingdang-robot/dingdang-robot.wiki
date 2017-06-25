@@ -262,7 +262,7 @@ ROBOT
 ### 如果使用的是 snowboy
 
 * 到 https://snowboy.kitt.ai/ ，训练你自己的模型；
-* 下载模型并上传到树莓派中；
+* 下载模型并上传到树莓派中，存放的路径可以随意，比如 /home/.dingdang/snowboy/my-model.pmdl ；
 * 修改 profile.yml 中 `snowboy` 的 `model` 的路径为你训练好的模型的路径。
 
 ## 优化百度语音识别准确度
