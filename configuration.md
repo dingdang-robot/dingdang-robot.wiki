@@ -57,7 +57,9 @@ baidu_yuyin:
     per: 0  # 发音人选择 0：女生；1：男生；3：度逍遥；4：度丫丫
 
 # 唤醒SST引擎
-stt_passive_engine: sphinx
+stt_passive_engine: sphinx # 如果要使用 snowboy，改用 snowboy-stt
+
+# pocketsphinx 唤醒SST引擎（默认）
 pocketsphinx:
     fst_model: '/home/pi/g014b2b/g014b2b.fst'                              
     hmm_dir: '/usr/share/pocketsphinx/model/hmm/en_US/hub4wsj_sc_8k' #optional
@@ -239,9 +241,11 @@ aplay temp.wav
 
 ## 修改唤醒词
 
-### 如果使用 PocketSphinx
+叮当默认的唤醒词是“叮当”（DINGDANG），如果需要换成其他唤醒词，根据你选用的 STT 引擎，有不同的方法。
 
-* 在配置文件中修改 `robot_name` 和 `robot_name_cn` 配置项；
+### 如果使用的是 PocketSphinx
+
+* 在 profile.yml 配置文件中修改 `robot_name` 和 `robot_name_cn` 配置项；
 * 编写一个 keyword.txt 文件，包含至少两个名字的全拼：
 
 ```
@@ -255,7 +259,7 @@ ROBOT
 * 把得到的 `.dic` 文件和 `.lm` 文件分别重命名为 `dictionary` 和 `languagemodel`，替换 /home/pi/.dingdang/vocabularies/pocketsphinx-vocabulary/keyword 下的同名文件。
 * 重新运行 dingdang ，看看新的唤醒词灵敏度如何。如果不理想，换成别的唤醒词。
 
-### 如果使用 snowboy
+### 如果使用的是 snowboy
 
 * 到 https://snowboy.kitt.ai/ ，训练你自己的模型；
 * 下载模型并上传到树莓派中；
