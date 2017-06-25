@@ -301,11 +301,15 @@ ROBOT
 搜索
 ```
 
+有用户反映换成自己的百度语音识别 API Key 和 API Secret 后，即使上传了 command.txt ，识别效果好像依然不如镜像自带的 API Key 和 API Secret 的效果。我不是百度语音的开发者，但大致猜测这个 command.txt 主要是取到提高被识别的权重的作用，当你坚持使用上一段时间，效果应该会逐步提升。
+
 ## 网易邮箱说明
 
 如果使用网易邮箱服务，需要访问如下页面，允许使用第三方客户端收发邮件：
 
-http://config.mail.163.com/settings/imap/index.jsp?uid=你的邮箱地址
+http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
+
+注意把链接中 `您的邮箱地址` 改为您真实的网易邮箱地址。
 
 ## 设置开机启动
 
