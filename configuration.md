@@ -340,4 +340,4 @@ python /home/pi/dingdang/dingdang.py
 exit 0
 ``` 
 
-启动后如需登录微信，可以叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码即可。
+启动后如需登录微信，可以使用 [SendQR](https://github.com/wzpan/dingdang-robot/wiki/plugins#sendqr) 插件，叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码。也可以使用 @hhao 贡献的 [webserver](https://github.com/dingdang-robot/dingdang-contrib/blob/master/WebServer.py) 插件，叫叮当 “启动Web服务器”，然后访问 http://叮当的ip:8088 ，里头找到 wxqr.png ，再拿手机扫码。
