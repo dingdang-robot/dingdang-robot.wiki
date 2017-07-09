@@ -4,6 +4,8 @@
 
 镜像安装方法请参见：[镜像安装](https://github.com/wzpan/dingdang-robot/wiki/install#%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
 
+树莓派 pi 账号的密码默认是 raspberry 。
+
 ## dingdang-2017-6-11.img
 
 - 大幅提升响应速度；
