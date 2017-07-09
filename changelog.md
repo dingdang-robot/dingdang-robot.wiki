@@ -1,5 +1,7 @@
 # ChangeLog
 
+本镜像适用于树莓派系列的主板。其他主机请参考 [手动安装教程](https://github.com/wzpan/dingdang-robot/wiki/install#%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85)。
+
 为了节省您的下载时间，镜像一律使用最高等级的压缩率压缩。解压需耗时约 5 分钟。请下载完后先验证 MD5 值是否正确，然后耐心等待压缩完成。
 
 镜像安装方法请参见：[镜像安装](https://github.com/wzpan/dingdang-robot/wiki/install#%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
