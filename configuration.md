@@ -8,6 +8,7 @@
 * [优化百度语音识别准确度](#优化百度语音识别准确度)
 * [网易邮箱说明](#网易邮箱说明)
 * [设置开机启动](#设置开机启动)
+* [其他常见问题](#其他常见问题)
 
 ## 配置文件
 
@@ -57,7 +58,7 @@ baidu_yuyin:
     per: 0  # 发音人选择 0：女生；1：男生；3：度逍遥；4：度丫丫
 
 # 唤醒SST引擎
-stt_passive_engine: sphinx # 如果要使用 snowboy，改用 snowboy-stt
+stt_passive_engine: sphinx # 如果要使用 snowboy，改为 snowboy-stt
 
 # pocketsphinx 唤醒SST引擎（默认）
 pocketsphinx:
@@ -341,3 +342,13 @@ exit 0
 ``` 
 
 启动后如需登录微信，可以使用 [SendQR](https://github.com/wzpan/dingdang-robot/wiki/plugins#sendqr) 插件，叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码。也可以使用 @hhao 贡献的 [webserver](https://github.com/dingdang-robot/dingdang-contrib/blob/master/WebServer.py) 插件，叫叮当 “启动Web服务器”，然后访问 http://叮当的ip:8088 ，里头找到 wxqr.png ，再拿手机扫码。
+
+## 其他常见问题
+
+* 叮当镜像的账户和密码是什么？
+
+  - 默认的账户和密码和 Raspbian 系统相同。账户名为 pi，密码为 raspberry。
+
+* 叮当主动聆听或者说话功能工作不正常，提示 Authentication Error。
+
+  - 请确保您已创建了百度语音的应用，申请了语音识别和语音合成两个功能，并且准确填写了 API Key 和 API Secret 。
