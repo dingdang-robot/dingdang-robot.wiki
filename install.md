@@ -195,7 +195,7 @@ sudo cp ~/m2m-aligner-1.2/m2m-aligner /usr/local/bin/m2m-aligner
 编译安装 MITLMT：
 
 ``` sh
-cd mitlm_0.4.1/
+cd mitlm-0.4.1/
 sudo ./configure
 sudo make install
 ```
