@@ -105,6 +105,15 @@ mkdir ~/.dingdang
 
 将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 ~/.dingdang/profile.yml 。
 
+### 安装 Sox
+
+百度的语音合成结果返回的是 mp3 格式的音频，因此需要安装一个 mp3 播放器播放合成结果：
+
+``` sh
+sudo apt-get install sox  # 用于播放音乐
+sudo apt-get install libsox-fmt-mp3 # 添加 sox 的 mp3 格式支持
+```
+
 ### 安装 PocketSphinx 离线STT引擎
 
 PocketSphinx 是叮当所使用的离线STT引擎，用于离线唤醒。要使用它总共需要安装如下一些程序：
