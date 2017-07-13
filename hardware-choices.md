@@ -44,15 +44,15 @@ Coming soon
 
 如果选购的是 USB 音箱，那么建议不要直接把 USB 插入到树莓派上供电，否则会有比较大的电流声干扰，影响音质。可以插到一个单独的 USB 插头上。
 
-不建议选购蓝牙音箱，因为在树莓派上连接比较麻烦，而且响应速度较慢，容易卡顿。
+不建议使用蓝牙音箱，因为配置比较麻烦。如果依然希望使用蓝牙音箱，建议升级一下 pulseaudio 。参见 <http://youness.net/raspberry-pi/bluetooth-headset-raspberry-pi-3-ad2p-hsp>
 
 关于音箱的接入还有一个建议：和麦克风尽量隔开距离，以免播放音乐的时候误唤醒麦克风。
 
 ## 蓝牙耳机
 
-除了麦克风+音箱的外设方案，还可以考虑使用蓝牙耳机。好处是交互范围取决于蓝牙耳机的范围，缺点是配置比较麻烦，而且和蓝牙音箱一样存在性能问题。
+除了麦克风+音箱的外设方案，还可以考虑使用蓝牙耳机。好处是交互范围取决于蓝牙耳机的范围，缺点是配置比较麻烦。
 
-这里提供一篇设置蓝牙耳机的参考教程：http://youness.net/raspberry-pi/bluetooth-headset-raspberry-pi-3-ad2p-hsp 
+这里提供一篇设置蓝牙耳机的参考教程：<http://youness.net/raspberry-pi/bluetooth-headset-raspberry-pi-3-ad2p-hsp>
 
 ## 内存卡
 
