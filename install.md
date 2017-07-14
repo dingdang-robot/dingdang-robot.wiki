@@ -100,10 +100,10 @@ sudo pip install -r dingdang/client/requirements.txt
 接下来创建一个 .dingdang 目录，该目录用于维护你的个人数据：
 
 ``` sh
-mkdir ~/.dingdang
+mkdir /home/pi/.dingdang
 ```
 
-将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 ~/.dingdang/profile.yml 。
+将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 /home/pi/.dingdang/profile.yml 。
 
 ### 安装 Sox
 
@@ -253,7 +253,7 @@ git pull
 4. 如果安装了第三方插件 dingdang-contrib，进入 .dingdang/contrib，更新下第三方插件：
 
 ``` sh
-cd ~/.dingdang/contrib
+cd /home/pi/.dingdang/contrib
 git pull
 pip install --upgrade -r requirements.txt
 ```
