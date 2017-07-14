@@ -14,6 +14,8 @@
 
 配置文件位于 /home/pi/.dingdang/profile.yml 下。每次修改，需重启叮当生效。
 
+如果使用网易邮箱，注意阅读 [网易邮箱说明](#网易邮箱说明) 。
+
 ``` yml
 robot_name: 'DINGDANG'  # 必须使用大写
 robot_name_cn: '叮当'
