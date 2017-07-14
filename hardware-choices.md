@@ -20,17 +20,18 @@
 
 相比普通麦克风，麦克风阵列的拾音范围更大，允许隔着叮当一段距离依然可以唤醒和交流。因此推荐选购麦克风阵列。而阵列的数量越多，效果会越好，价格也会越高。因此，您可以依据自己的经济能力选择不同阵列数量的麦克风。
 
-以下是经过本人测试的，推荐考虑的麦克风阵列模块。如果您是麦克风阵列模块厂家，希望将你们的产品列入推荐列表，请先[联系我](mailto:m@hahack.com) 。
+以下是推荐考虑的麦克风阵列模块。如果您是麦克风阵列模块厂家，希望将你们的产品列入推荐列表，请先[联系我](mailto:m@hahack.com) 。
 
 也建议 [加入叮当QQ交流群](http://onmw7y6f4.bkt.clouddn.com/dingdang-group.png) ，群里偶尔会开展 Mic 阵列的团购。
 
 ### 二阵列
 
 * [ReSpeaker 2 Mics Pi HAT](http://wiki.seeed.cc/Respeaker_2_Mics_Pi_HAT/) - 专门为树莓派打造的 2 阵列开发板，带 2 Mic 阵列，有声卡，支持外接 3.5mm 音频输出。
+* [Amazon AVS DS20921](http://conexant.com/amazon-avs/)
 
 ### 四阵列
 
-Coming soon
+* [Amazon AVS DS20924](http://conexant.com/amazon-avs/)
 
 ### 七阵列
 
