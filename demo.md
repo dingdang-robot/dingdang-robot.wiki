@@ -9,6 +9,6 @@
 * 音乐播放：http://onmw7y6f4.bkt.clouddn.com/%E6%92%AD%E6%94%BE%E9%9F%B3%E4%B9%90.mp3
 * 倒计时拍照：http://v.youku.com/v_show/id_XMjc3OTc0MDczMg==.html?spm=a2h3j.8428770.3416059.1
 * 使用微信控制机器人：http://v.youku.com/v_show/id_XMjc3OTcyOTE1Mg==.html?spm=a2h3j.8428770.3416059.1
-* 控制家电 http://t.cn/RK05OV8
+* 控制家电：http://t.cn/RK05OV8
 
 如果您有更酷的演示视频，欢迎邮件告知我，添加进这个列表中。
