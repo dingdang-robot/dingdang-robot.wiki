@@ -353,7 +353,7 @@ exit 0
 
   - 默认的账户和密码和 Raspbian 系统相同。账户名为 pi，密码为 raspberry。
 
-* 叮当主动聆听或者说话功能工作不正常，提示 Authentication Error。
+* 叮当主动聆听或者说话功能工作不正常，提示 Authentication Failed。
 
   - 请确保您已创建了百度语音的应用，申请了语音识别和语音合成两个功能，并且准确填写了 API Key 和 API Secret 。
 
