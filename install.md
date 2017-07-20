@@ -214,7 +214,7 @@ sudo make install
 ```
 cd is2013-conversion/phonetisaurus/src
 sudo make
-sudo cp ../bin/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
+sudo cp ../../bin/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
 ```
 
 然后需要下载已编译好的 Phonetisaurus FST 模型以及叮当内置的词汇模型：
