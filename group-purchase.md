@@ -2,7 +2,7 @@
 
 ## ReSpeaker 阵列团购活动
 
-### 团购目标
+### 团购目标及价格
 
 * [ReSpeaker 2 Mic HAT](http://wiki.seeed.cc/Respeaker_2_Mics_Pi_HAT/)。价格（元）：
   - 团购 10 个 = 85 折，80*0.85=68；
