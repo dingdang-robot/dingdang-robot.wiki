@@ -14,7 +14,7 @@
 
 配置文件位于 /home/pi/.dingdang/profile.yml 下（注意是加了点的 .dingdang ）。每次修改，需重启叮当生效。
 
-如果使用网易邮箱，注意阅读 [网易邮箱说明](#网易邮箱说明) 。
+> 如果使用网易邮箱，注意阅读 [网易邮箱说明](#网易邮箱说明) 。
 
 ``` yml
 robot_name: 'DINGDANG'  # 必须使用大写
@@ -80,6 +80,7 @@ tuling:
     tuling_key: '填写你的图灵机器人API Key'
 
 # 邮箱
+# 如果使用网易邮箱，还需设置允许第三方客户端收发邮件
 email:
     enable: true
     address: '你的邮箱地址'
