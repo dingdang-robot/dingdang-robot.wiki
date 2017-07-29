@@ -97,7 +97,7 @@ sudo pip install --upgrade setuptools
 sudo pip install -r dingdang/client/requirements.txt
 ```
 
-接下来创建一个 .dingdang 目录，该目录用于维护你的个人数据：
+接下来创建一个 **.dingdang** 目录，该目录用于维护你的个人数据（注意是带了点的 `.dingdang` 目录）：
 
 ``` sh
 mkdir /home/pi/.dingdang
@@ -220,7 +220,7 @@ sudo cp ../../bin/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
 然后需要下载已编译好的 Phonetisaurus FST 模型以及叮当内置的词汇模型：
 
 * g014b2b.zip：https://pan.baidu.com/s/1o7MrWIA 下载完后放在 /home/pi/ 目录下执行 `unzip` 命令解压。
-* vocabularies.zip：https://pan.baidu.com/s/1pLwizTT 下载完后放在 /home/pi/.dingdang/ 目录下执行 `unzip` 命令解压。注意是带了点的
+* vocabularies.zip：https://pan.baidu.com/s/1pLwizTT 下载完后放在 /home/pi/**.dingdang**/ 目录下执行 `unzip` 命令解压。注意是带了点的
  `.dingdang` 目录。
 
 注意如果你是在另外一台机上下载这两个文件，你可能需要使用 [fstp](http://www.cnblogs.com/chen1987lei/archive/2010/11/26/1888391.html) 命令来发送文件至叮当的主机上。
