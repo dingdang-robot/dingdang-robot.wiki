@@ -1,8 +1,12 @@
 # 常见问题自助
 
+* 叮当镜像的账户和密码是什么？
+
+答：默认的账户和密码和 Raspbian 系统相同。账户名为 pi，密码为 raspberry。
+
 * 启动后报如下错误：![](http://onmw7y6f4.bkt.clouddn.com/vocabularies.png)
 
-  - 请确保 [vocabularies.zip 已下载并解压到正确位置](https://github.com/wzpan/dingdang-robot/wiki/install#%E5%AE%89%E8%A3%85-phonetisaurus-m2m-aligner-%E4%BB%A5%E5%8F%8A-mitlm)。
+答：请确保 [vocabularies.zip 已下载并解压到正确位置](https://github.com/wzpan/dingdang-robot/wiki/install#%E5%AE%89%E8%A3%85-phonetisaurus-m2m-aligner-%E4%BB%A5%E5%8F%8A-mitlm)。
 
 * 启动后报这个错误是什么原因？
 
@@ -12,7 +16,7 @@ Cannot connect to server request channel
 jack server is not running or cannot be started
 ```
 
-  - PyAudio 的提醒信息。不影响工作，不用管。
+答：PyAudio 的提醒信息。不影响工作，不用管。
 
 * 启动后报这个错误是什么原因？
 
@@ -33,7 +37,7 @@ Traceback (most recent call last):
 ImportError: cannot import name IncompleteRead
 ```
 
-  - pip 的问题。重装 pip 。例如可以使用 `easy_install` 安装：
+答：pip 的问题。重装 pip 。例如可以使用 `easy_install` 安装：
 
 ``` sh
 easy_install pip
@@ -41,16 +45,24 @@ easy_install pip
 
 * 启动后报下面这样的错误：![](http://onmw7y6f4.bkt.clouddn.com/6B78F63BD70AAE479C11EDCEADA45306.jpg)
 
-  - /home/pi/.dingdang/profile.yml 格式错误。请检查你的内容是不是破坏了YAML格式要求。
+答：/home/pi/.dingdang/profile.yml 格式错误。请检查你的内容是不是破坏了YAML格式要求。
 
 * 微信登录成功了，但发出的指令没有任何响应。
 
-  - 发给微信里自己的微信账号，而不是发给文件传输助手。比如，你的微信昵如果是“赵日天”，那么就找到“赵日天”这个微信号，进去发信息。
+答：发给微信里自己的微信账号，而不是发给文件传输助手。比如，你的微信昵如果是“赵日天”，那么就找到“赵日天”这个微信号，进去发信息。
 
 * 关了终端后叮当就不工作了，怎么办？
 
-  - 应该使用 tmux 或 screen 或 nohup 等终端复用工具来挂机。
+答：应该使用 tmux 或 screen 或 nohup 等终端复用工具来挂机。
 
 * OpenFST 编译好久啊。
 
-  - 耐心等待。
+答：耐心等待。
+
+* 叮当主动聆听或者说话功能工作不正常，提示 Authentication Failed。
+
+答：请确保您已创建了百度语音的应用，申请了语音识别和语音合成两个功能，并且准确填写了 API Key 和 API Secret 。
+
+* 叮当总是过快结束主动聆听。
+
+当使用较差的麦克风时，麦克风听到的声音小，容易判断为没说话而过快结束聆听。可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L297) 里的 0.8 这个值设置小一些，使结束聆听的条件变得更苛刻一点，从而延长聆听时间。如果没有这个问题，则不建议修改本值，以避免说完话后还要等一段时间才能结束聆听。
