@@ -43,6 +43,16 @@ ImportError: cannot import name IncompleteRead
 easy_install pip
 ```
 
+* 启动后报如下错误：![](http://onmw7y6f4.bkt.clouddn.com/3B096C180A19E48C68605ED329E28B4B.png)
+
+答：邮箱没有配置好。注意如下几个要求：
+
+1. 不要使用QQ邮箱；
+2. 如果使用网易邮箱，密码应该是客户端授权码；
+3. 如果使用网易邮箱，还需开启未认证客户端的使用权限。
+
+请详细参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节配置好邮箱。
+
 * 启动后报下面这样的错误：![](http://onmw7y6f4.bkt.clouddn.com/6B78F63BD70AAE479C11EDCEADA45306.jpg)
 
 答：/home/pi/.dingdang/profile.yml 格式错误。请检查你的内容是不是破坏了YAML格式要求。
