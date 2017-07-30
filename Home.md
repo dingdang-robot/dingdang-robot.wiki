@@ -2,6 +2,7 @@ Welcome to the dingdang wiki!
 
 * [安装](install)
 * [配置](configuration)
+* [常见问题](troubleshooting)
 * [硬件选购建议](hardware-choices)
 * [Change Log](changelog)
 * [官方插件](plugins)
