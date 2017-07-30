@@ -43,7 +43,11 @@ ImportError: cannot import name IncompleteRead
 easy_install pip
 ```
 
-* 启动后报如下错误：![](http://onmw7y6f4.bkt.clouddn.com/3B096C180A19E48C68605ED329E28B4B.png)
+* 启动后报如下错误：
+
+```
+error: command SEARCH illegal in state AUTH, only allowed in states SELECTED
+```
 
 答：邮箱没有配置好。注意如下几个要求：
 
