@@ -350,3 +350,4 @@ exit 0
 
 ## 其他常见问题
 
+请参见 [常见问题自助](https://github.com/wzpan/dingdang-robot/wiki/troubleshooting)
