@@ -350,14 +350,3 @@ exit 0
 
 ## 其他常见问题
 
-* 叮当镜像的账户和密码是什么？
-
-  - 默认的账户和密码和 Raspbian 系统相同。账户名为 pi，密码为 raspberry。
-
-* 叮当主动聆听或者说话功能工作不正常，提示 Authentication Failed。
-
-  - 请确保您已创建了百度语音的应用，申请了语音识别和语音合成两个功能，并且准确填写了 API Key 和 API Secret 。
-
-* 叮当总是过快结束主动聆听。
-
-  - 当使用较差的麦克风时，麦克风听到的声音小，容易判断为没说话而过快结束聆听。可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L297) 里的 0.8 这个值设置小一些，使结束聆听的条件变得更苛刻一点，从而延长聆听时间。如果没有这个问题，则不建议修改本值，以避免说完话后还要等一段时间才能结束聆听。
