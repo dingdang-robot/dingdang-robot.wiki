@@ -1,4 +1,4 @@
-# 常见错误自助
+# 常见问题自助
 
 * 启动后报如下错误：![](http://onmw7y6f4.bkt.clouddn.com/vocabularies.png)
 
