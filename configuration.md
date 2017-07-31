@@ -342,6 +342,7 @@ ln -s /home/pi/.asoundrc /root/.asoundrc
 #
 #
 ...
+sleep 5
 python /home/pi/dingdang/dingdang.py
 exit 0
 ``` 
