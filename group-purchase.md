@@ -21,12 +21,10 @@
 
 本活动主要是用于拼团争取优惠价格。作者不负责发货，不是渠道商，不赚回扣，不处理售后，不承担风险。
 
-目前是处于预报名阶段，具体团购形式还未正式确定。待正式确定会在群里及本页面更新。届时请留意。
-
 ### 常见问题
 
 * ReSpeaker 2 Mic HAT 效果怎么样？
-  - 没有试过。这是官方演示视频：https://www.seeedstudio.com/ReSpeaker-2-Mics-Pi-HAT-p-2874.html
+  - 两米内可交流。这是官方演示视频：https://www.seeedstudio.com/ReSpeaker-2-Mics-Pi-HAT-p-2874.html
 * ReSpeaker 7 Mic Array 效果怎么样？
   - 效果不错。隔着四五米仍然可以自然音量交流。
 * 如何报名？
