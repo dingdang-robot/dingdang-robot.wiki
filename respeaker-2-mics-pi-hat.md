@@ -2,6 +2,14 @@
 
 本教程适用于 [ReSpeaker 2-Mics Pi HAT](http://wiki.seeed.cc/Respeaker_2_Mics_Pi_HAT/) ，使用其他麦克风的朋友请参考其他配置教程。
 
+## 事前准备
+
+如果以前配置过 `.asoundrc` ，需要将之删除：
+
+``` sh
+rm /home/pi/.asoundrc
+```
+
 ## 安装驱动
 
 ``` sh
