@@ -116,7 +116,7 @@ camera:
 
 > 坚持住！配置麦克风和音响是新用户使用叮当过程中最容易卡住的环节。只要完成这一步，后面就没什么难题啦。
 
-> 如果您使用的是 ReSpeaker 2 Mic HAT，则请参见 [ReSpeaker 2 Mic HAT 配置教程](respeaker-2-mic-hat)，无需阅读本节设置。
+> 如果您使用的是 ReSpeaker 2 Mic HAT，则请参见 [ReSpeaker 2-Mics Pi HAT 配置教程](respeaker-2-mics-pi-hat)，无需阅读本节设置。
 
 建议通过 .asoundrc 文件来配置麦克风和音响。
 
