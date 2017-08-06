@@ -1,0 +1,55 @@
+# ReSpeaker 2-Mic HAT 配置教程
+
+## 安装驱动
+
+``` sh
+git clone https://github.com/respeaker/seeed-voicecard
+cd seeed-voicecard
+sudo ./install.sh
+reboot
+```
+
+完成后可以使用 `aplay -l` 命令检查一下是否包含 `seeedvoicecard` 的播放设备。
+
+``` sh
+pi@raspberrypi:~ $ aplay -l
+**** List of PLAYBACK Hardware Devices ****
+card 0: seeedvoicecard [seeed-voicecard], device 0: bcm2835-i2s-wm8960-hifi wm8960-hifi-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
+
+## 配置
+
+先应用默认的 alsa 设置：
+
+``` sh
+sudo alsactl --file=asound.state restore
+```
+
+如果对外放音量和麦克风音量大小不满意，可以使用 `alsamixer` 进行调整：
+
+``` sh
+alsamixer
+```
+
+先重点设置 `Speaker`、`Playback` 的音量，3D 也可以适当开一些。
+
+之后按 `F4` 键切换到录音设置界面，把 `Capture` 也开大。
+
+完成后可以用如下方法测试下是否 ok ：
+
+``` sh
+arecord -d 3 temp.wav  # 测试录音3秒
+aplay temp.wav # 播放录音看看效果
+```
+
+如果效果理想，此时可以将当前配置保存：
+
+``` sh
+sudo alsactl --file=asound.state store
+```
+
+## 开机音量重置问题
+
+如果遇到开机音量重置的问题，可以参考 [设置开机启动](https://github.com/wzpan/dingdang-robot/wiki/configuration#设置开机启动) 教程，设置开机后读取已保存的音量设置。
