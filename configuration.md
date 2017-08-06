@@ -333,7 +333,7 @@ sudo python /home/pi/dingdang/dingdang.py &
 
 为了使叮当的重新启动插件可用（重新启动插件要求root权限），在执行时加了 `sudo`。如果希望叮当在开机时在终端中启动，可以修改执行命令为：`sudo lxterminal -e "python /home/pi/dingdang/dingdang.py"`。
 
-对于使用 ReSpeaker 2 Mic HAT 的用户，如果遇到重启后音量为 0 的问题，可以把启动脚本改为：
+对于使用 ReSpeaker 2 Mic HAT 的用户，如果遇到重启后音量为 0 的问题，可以在设置好音量后先执行 `sudo alsactl --file=asound.state store` 命令，保存音量设置。然后把启动脚本改为：
 
 ``` sh
 #!/bin/bash
