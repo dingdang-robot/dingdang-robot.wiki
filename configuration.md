@@ -321,31 +321,46 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 
 如果希望开机启动叮当，可以这么做：
 
-1. 创建 /home/pi/.dingdang 到 /root/.dingdang 的软链接：
+在 /home/pi 目录下新建一个启动脚本 dingdang.sh ，内容为：
 
 ``` sh
-ln -s /home/pi/.dingdang /root/.dingdang
-```
-
-2. 如果你配置了 /home/pi/.asoundrc，也创建一个到 /root/.dingdang 的软链接：
-
-``` sh
-ln -s /home/pi/.asoundrc /root/.asoundrc
-```
-
-3. 将叮当的执行命令加到 /etc/rc.local 里的 `exit 0` 之前：
-
-``` sh
-#!/bin/sh -e
-#
-# rc.local
-#
-#
-...
+#!/bin/bash
 sleep 5
-python /home/pi/dingdang/dingdang.py
-exit 0
-``` 
+sudo python /home/pi/dingdang/dingdang.py &
+```
+
+带上 `sleep 5` 是为了确保 alsa 加载完成后才启动叮当，避免启动后没有语音提示。
+
+为了使叮当的重新启动插件可用（重新启动插件要求root权限），在执行时加了 `sudo`。如果希望叮当在开机时在终端中启动，可以修改执行命令为：`sudo lxterminal -e "python /home/pi/dingdang/dingdang.py"`。
+
+对于使用 ReSpeaker 2 Mic HAT 的用户，如果遇到重启后音量为 0 的问题，可以把启动脚本改为：
+
+``` sh
+#!/bin/bash
+sleep 5
+alsactl --file=/home/pi/asound.state restore
+sleep 1
+sudo python /home/pi/dingdang/dingdang.py &
+```
+
+之后在 /home/pi/.config 下找到 autostart 的文件夹。在该文件夹下创建一个空文件，文件名自拟，后缀必须是desktop，如：dingdang.desktop。
+
+用编辑器打开该文件，修改文件内容如下并保存：
+
+```
+[Desktop Entry]
+Name=Dingdang
+Comment=Dingdang Robot
+Exec=sh /home/pi/dingdang.sh
+Icon=/home/pi/python_games/4row_black.png
+Terminal=false
+MultipleArgs=false
+Type=Application
+Categories=Application;Development;
+StartupNotify=true
+```
+
+`Name`、`Comment`、`Icon` 可以自定，分别表示启动项的名称、备注和图标。`Exec` 表示调用的指令，和在终端输入运行脚本的指令格式一致。
 
 启动后如需登录微信，可以使用 [SendQR](https://github.com/wzpan/dingdang-robot/wiki/plugins#sendqr) 插件，叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码。也可以使用 @hhao 贡献的 [webserver](https://github.com/dingdang-robot/dingdang-contrib/blob/master/WebServer.py) 插件，叫叮当 “启动Web服务器”，然后访问 http://叮当的ip:8080， 里头找到 wxqr.png ，再拿手机扫码。
 
