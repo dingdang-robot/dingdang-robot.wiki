@@ -1,6 +1,6 @@
 # ReSpeaker 2-Mics Pi HAT 配置教程
 
-本教程适用于 [ReSpeaker 2-Mics Pi HAT](http://wiki.seeed.cc/Respeaker_2_Mics_Pi_HAT/)
+本教程适用于 [ReSpeaker 2-Mics Pi HAT](http://wiki.seeed.cc/Respeaker_2_Mics_Pi_HAT/) ，使用其他麦克风的朋友请参考其他配置教程。
 
 ## 安装驱动
 
