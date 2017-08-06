@@ -83,4 +83,4 @@ error: command SEARCH illegal in state AUTH, only allowed in states SELECTED
 
 * 叮当的唤醒词误判率很高。
 
-答：使用长一点的唤醒词可以减少误判。例如，我亲测 PocketSphinx + 唤醒词 “HEYDINGDANG” 的误判率就比较低。另外，如果使用 ReSpeaker 2-Mics Pi HAT开发板，可以利用开发板上的开关，在不需要交互时临时禁用麦克风。方法见 [ReSpeaker-Switcher]（https://github.com/wzpan/ReSpeaker-Switcher）。
+答：使用长一点的唤醒词可以减少误判。例如，我亲测 PocketSphinx + 唤醒词 “HEYDINGDANG” 的误判率就比较低。另外，如果使用 ReSpeaker 2-Mics Pi HAT开发板，可以利用开发板上的开关，在不需要交互时临时禁用麦克风。方法见 [ReSpeaker-Switcher](https://github.com/wzpan/ReSpeaker-Switcher)。
