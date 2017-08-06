@@ -323,7 +323,13 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 
 如果希望开机启动叮当，可以这么做：
 
-在 /home/pi 目录下新建一个启动脚本 dingdang.sh ，内容为：
+1. 创建 /home/pi/.dingdang 到 /root/.dingdang 的软链接：
+
+``` sh
+ln -s /home/pi/.dingdang /root/.dingdang
+```
+
+2. 在 /home/pi 目录下新建一个启动脚本 dingdang.sh ，内容为：
 
 ``` sh
 #!/bin/bash
@@ -345,7 +351,7 @@ sleep 1
 sudo python /home/pi/dingdang/dingdang.py &
 ```
 
-之后在 /home/pi/.config 下找到 autostart 的文件夹。在该文件夹下创建一个空文件，文件名自拟，后缀必须是desktop，如：dingdang.desktop。
+3. 之后在 /home/pi/.config 下找到 autostart 的文件夹。在该文件夹下创建一个空文件，文件名自拟，后缀必须是desktop，如：dingdang.desktop。
 
 用编辑器打开该文件，修改文件内容如下并保存：
 
