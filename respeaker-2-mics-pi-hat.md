@@ -63,3 +63,7 @@ sudo alsactl --file=asound.state store
 ## 开机音量重置问题
 
 如果遇到开机音量重置的问题，可以参考 [设置开机启动](https://github.com/wzpan/dingdang-robot/wiki/configuration#设置开机启动) 教程，设置开机后读取已保存的音量设置。
+
+## 其他技巧
+
+1. 如果希望利用开发板上的按钮来实现开关麦克风，可以使用 [ReSpeaker-Switcher](https://github.com/wzpan/ReSpeaker-Switcher)。
