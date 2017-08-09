@@ -46,6 +46,24 @@ easy_install pip
 * 启动后报如下错误：
 
 ```
+ERROR:apscheduler.executors.default:Job "Notifier.gather (trigger: interval[0:00:30], next run at: 2017-08-09 22:38:45 HKT)" raised an exception
+Traceback (most recent call last):
+  File "/usr/local/lib/python2.7/dist-packages/apscheduler/executors/base.py", line 108, in run_job
+    retval = job.func(*job.args, **job.kwargs)
+  File "/home/pi/dingdang/client/notifier.py", line 41, in gather
+    [client.run() for client in self.notifiers]
+  File "/home/pi/dingdang/client/notifier.py", line 18, in run
+    self.timestamp = self.gather(self.timestamp)
+  File "/home/pi/dingdang/client/notifier.py", line 45, in handleEmailNotifications
+    emails = Email.fetchUnreadEmails(self.profile, since=lastDate)
+  File "/home/pi/dingdang/client/plugins/Email.py", line 145, in fetchUnreadEmails
+    (retcode, messages) = conn.search(None, '(UNSEEN)')
+  File "/usr/lib/python2.7/imaplib.py", line 639, in search
+    typ, dat = self._simple_command(name, *criteria)
+  File "/usr/lib/python2.7/imaplib.py", line 1087, in _simple_command
+    return self._command_complete(name, self._command(name, *args))
+  File "/usr/lib/python2.7/imaplib.py", line 837, in _command
+    ', '.join(Commands[name])))
 error: command SEARCH illegal in state AUTH, only allowed in states SELECTED
 ```
 
