@@ -16,7 +16,7 @@
 - 提高snowboy识别准确率；
 - 增加插件的enable开关，支持通过配置文件开关插件；
 - 改用sox播放mp3，缩短语音播放响应时间；
-- 更换阿里云镜像源为USTC镜像源，修改raspi源（#11）；
+- 更换阿里云镜像源为USTC镜像源，修改raspi源（[#11](https://github.com/wzpan/dingdang-robot/issues/11)）；
 - 集成 ReSpeaker 2-Mics Pi HAT 驱动（ReSpeaker 版）。
 
 分为两个版本：
