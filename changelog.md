@@ -8,6 +8,26 @@
 
 树莓派 pi 账号的密码默认是 raspberry 。
 
+## dingdang-2017-8-12
+
+- 若干 bug 改进；
+- 默认开启开机启动；
+- 增强了微信控制的能力；
+- 提高snowboy识别准确率；
+- 增加插件的enable开关，支持通过配置文件开关插件；
+- 改用sox播放mp3，缩短语音播放响应时间；
+- 集成 ReSpeaker 2-Mics Pi HAT 驱动（ReSpeaker 版）。
+
+分为两个版本：
+
+* dingdang-2017-8-12.img：叮当原生镜像；
+* dingdang-2017-8-12-respeaker.img：ReSpeaker 2-Mics Pi HAT 版镜像，集成了 ReSpeaker 的驱动支持。
+
+|  镜像  |  对应版本  | md5 值 | 说明 |
+| ------ | --------- | ---- |  ---- |
+| [dingdang-2017-8-12.img.gz](#) | [0.1.10](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.10) | coming soon | [备选百度云下载地址](#) （密码：） |
+| [dingdang-2017-8-12-respeaker.img.gz](#) | [respeaker-0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/respeaker-0.1.0) | coming soon | [备选百度云下载地址](#) （密码：） |
+
 ## dingdang-2017-6-11.img
 
 - 大幅提升响应速度；
