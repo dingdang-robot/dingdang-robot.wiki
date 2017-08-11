@@ -28,7 +28,7 @@
 | [dingdang-2017-8-12.img.gz](#) | [0.1.10](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.10) | coming soon | [备选百度云下载地址](#) （密码：） |
 | [dingdang-2017-8-12-respeaker.img.gz](#) | [respeaker-0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/respeaker-0.1.0) | coming soon | [备选百度云下载地址](#) （密码：） |
 
-## dingdang-2017-6-11.img
+## <del>dingdang-2017-6-11.img（已过时）</del>
 
 - 大幅提升响应速度；
 - 新增 SendQR 和天气插件；
