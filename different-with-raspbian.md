@@ -43,6 +43,7 @@
 * Phonetisaurus - 离线STT
 * python-pymad - 百度STT
 * git-core - 代码拉取
+* tightvncserver - VNC 服务器
 
 Python 依赖的若干程序：
 
