@@ -31,13 +31,7 @@ card 0: seeedvoicecard [seeed-voicecard], device 0: bcm2835-i2s-wm8960-hifi wm89
 
 ## 配置
 
-先应用默认的 alsa 设置：
-
-``` sh
-sudo alsactl --file=asound.state restore
-```
-
-如果对外放音量和麦克风音量大小不满意，可以使用 `alsamixer` 进行调整：
+使用 `alsamixer` 进行调整：
 
 ``` sh
 alsamixer
