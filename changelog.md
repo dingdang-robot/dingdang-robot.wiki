@@ -17,11 +17,11 @@
 - 增加插件的enable开关，支持通过配置文件开关插件；
 - 改用sox播放mp3，缩短语音播放响应时间；
 - 更换阿里云镜像源为USTC镜像源，修改raspi源（[#11](https://github.com/wzpan/dingdang-robot/issues/11)）；
-- ReSpeaker版专项优化：
+- ReSpeaker 2-Mics Pi HAT 版专项优化：
   - 集成 ReSpeaker 2-Mics Pi HAT 驱动；
-  - LED 灯控制；
-  - 按钮切换麦克风开关；
-  - 默认开启开机启动。
+  - 唤醒、思考和说话时会配合 LED 灯控制（暂不支持音乐模式）；
+  - 按钮可开关麦克风，从而开/关语音交互；
+  - 开机启动。
 
 分为两个版本：
 
