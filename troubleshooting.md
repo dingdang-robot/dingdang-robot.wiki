@@ -40,7 +40,8 @@ ImportError: cannot import name IncompleteRead
 答：pip 的问题。重装 pip 。例如可以使用 `easy_install` 安装：
 
 ``` sh
-easy_install pip
+sudo apt-get remove python-pip  # 先卸掉原来的 pip
+sudo easy_install pip # 重装 pip
 ```
 
 * 启动后报如下错误：
