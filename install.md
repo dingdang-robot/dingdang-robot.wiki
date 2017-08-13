@@ -82,19 +82,32 @@ sudo raspi-config
 ``` sh
 sudo apt-get update
 sudo apt-get upgrade --yes
-sudo apt-get install emacs git-core python-dev python-pip bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad --yes
+sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad --yes
+sudo easy_install pip
 ```
 
 之后[配置下你的麦克风和音响](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E9%BA%A6%E5%85%8B%E9%A3%8E)确保能正常工作。
 
 ### 安装叮当
 
-把 dingdang-robot 项目拉取下来，并安装必须的 pypi 库：
+把 dingdang-robot 项目拉取下来：
 
 ``` sh
 git clone https://github.com/wzpan/dingdang-robot.git dingdang
+```
+
+如果使用的是 ReSpeaker 2-Mics Array HAT 作为麦克风阵列开发板，推荐把代码切换到 `respeaker` 分支（如果是其他麦克风则跳过这一步）：
+
+``` sh
+cd dingdang
+git checkout respeaker
+```
+
+之后安装必须的 pypi 库：
+
+``` sh
 sudo pip install --upgrade setuptools
-sudo pip install -r dingdang/client/requirements.txt
+sudo pip install -r client/requirements.txt
 ```
 
 接下来创建一个 **.dingdang** 目录，该目录用于维护你的个人数据（注意是带了点的 `.dingdang` 目录）：
@@ -242,16 +255,23 @@ python dingdang.py
 
 ## 安装后续
 
-1. 先终端执行 `raspi-config` 进入树莓派命令，进入高级设置，开启 Expand File System，扩展您的 Micro-SD 卡空间（否则刷完只有 8G 容量）。
-2. 参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节，完成配置。
-3. 进入 dingdang 的目录，更新一下 dingdang ：
+1. （针对树莓派镜像安装用户）如果树莓派还没连接网路，先连接网络。把安装好叮当的 TF 卡通过读卡器插入到你的电脑，然后找到那张卡里头的 etc/wpa_supplicant/wpa_supplicant.conf ，用编辑器打开：
+
+    ``` sh
+    sudo EDITOR wpa_supplicant.conf  # EDITOR 请换成您熟悉的编辑器
+    ```
+然后把 `ssid` 和 `password` 改成您的网络的 SSID 和密码即可。完成后可以取出 TF 卡插回树莓派中。
+
+2. 终端执行 `raspi-config` 进入树莓派命令，进入高级设置，开启 Expand File System，扩展您的 Micro-SD 卡空间（否则刷完只有 8G 容量）。
+3. 参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节，完成配置。
+4. 进入 dingdang 的目录，更新一下 dingdang ：
 
 ``` sh
 cd ~/dingdang
 git pull
 ```
 
-4. 如果安装了第三方插件 dingdang-contrib，进入 .dingdang/contrib，更新下第三方插件：
+5. 如果安装了第三方插件 dingdang-contrib，进入 .dingdang/contrib，更新下第三方插件：
 
 ``` sh
 cd /home/pi/.dingdang/contrib
@@ -259,7 +279,7 @@ git pull
 pip install --upgrade -r requirements.txt
 ```
 
-5. 运行叮当：
+6. 运行叮当：
 
 ``` sh
 python dingdang.py
