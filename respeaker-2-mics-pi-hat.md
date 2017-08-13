@@ -37,7 +37,9 @@ card 0: seeedvoicecard [seeed-voicecard], device 0: bcm2835-i2s-wm8960-hifi wm89
 alsamixer
 ```
 
-先重点设置 `Speaker`、`Playback` 的音量，3D 也可以适当开一些。
+先重点设置 `Headphone`、`Speaker`、`Playback` 的音量，3D 也可以适当开一些。
+
+![](https://github.com/SeeedDocument/MIC_HATv1.0_for_raspberrypi/blob/master/img/alsamixer.png?raw=true)
 
 之后按 `F4` 键切换到录音设置界面，把 `Capture` 也开大。
 
