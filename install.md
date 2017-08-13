@@ -262,7 +262,7 @@ python dingdang.py
     ```
 然后把 `ssid` 和 `password` 改成您的网络的 SSID 和密码即可。完成后可以取出 TF 卡插回树莓派中。
 
-2. 终端执行 `raspi-config` 进入树莓派命令，进入高级设置，开启 Expand File System，扩展您的 Micro-SD 卡空间（否则刷完只有 8G 容量）。
+2. 终端执行 `raspi-config` 进入树莓派命令，进入 Advanced Options ，开启 Expand File System，扩展您的 Micro-SD 卡空间（否则刷完只有 8G 容量）。使用 Respeaker 2-Mics Pi HAT 的用户，还推荐进入 Interfacing Options ，开启 SPI ，以支持控制 LED 灯。
 3. 参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节，完成配置。
 4. 进入 dingdang 的目录，更新一下 dingdang ：
 
