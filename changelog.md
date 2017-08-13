@@ -30,8 +30,8 @@
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [dingdang-2017-8-13.img.gz](#) | [0.1.11](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.10) | coming soon | [备选百度云下载地址](#) （密码：） |
-| [dingdang-2017-8-13-respeaker.img.gz](#) | [respeaker-0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/respeaker-0.1.0) | coming soon | [备选百度云下载地址](#) （密码：） |
+| [dingdang-2017-8-13.img.gz](#) | [0.1.11](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.11) | coming soon | [备选百度云下载地址](#) （密码：） |
+| [dingdang-2017-8-13-respeaker.img.gz](#) | [respeaker-v0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/respeaker-v0.1.0) | coming soon | [备选百度云下载地址](#) （密码：） |
 
 ## <del>dingdang-2017-6-11.img（已过时）</del>
 
