@@ -8,6 +8,8 @@
 
 树莓派 pi 账号的密码默认是 raspberry 。
 
+镜像安装完成后，务必遵循 [安装后续](https://github.com/wzpan/dingdang-robot/wiki/install#%E5%AE%89%E8%A3%85%E5%90%8E%E7%BB%AD) ，完成配置，并升级一下叮当和插件才使用。
+
 ## dingdang-2017-8-13
 
 - **注意啦**：默认唤醒词由“叮当”更换为“嘿叮当”，以降低误识别率；
