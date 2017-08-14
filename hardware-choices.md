@@ -31,7 +31,8 @@
 
 ### 四阵列
 
-* PS4 eyes - PS4 淘汰的配件，包含四阵列麦克风和摄像头，免驱使用。
+* PS4 eyes - PS4 淘汰的配件，包含四阵列麦克风和摄像头，免驱使用。由于是淘汰下来的配件，价格也比较便宜，可以到淘宝上找找。
+* [ReSpeaker 4-Mics Pi HAT](https://github.com/SeeedDocument/ReSpeaker-4-Mics-Pi-HAT/blob/master/4mics_hat.md)
 * [Amazon AVS DS20924](http://conexant.com/amazon-avs/)
 
 ### 七阵列
