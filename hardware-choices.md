@@ -31,6 +31,7 @@
 
 ### 四阵列
 
+* PS4 eyes - PS4 淘汰的配件，包含四阵列麦克风和摄像头，免驱使用。
 * [Amazon AVS DS20924](http://conexant.com/amazon-avs/)
 
 ### 七阵列
