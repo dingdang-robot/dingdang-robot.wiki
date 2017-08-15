@@ -70,7 +70,7 @@ error: command SEARCH illegal in state AUTH, only allowed in states SELECTED
 
 答：邮箱没有配置好。注意如下几个要求：
 
-1. 不要使用QQ邮箱；
+1. 不要使用QQ邮箱，不要使用网易手机邮箱；
 2. 如果使用网易邮箱，密码应该是客户端授权码；
 3. 如果使用网易邮箱，还需开启未认证客户端的使用权限。
 
