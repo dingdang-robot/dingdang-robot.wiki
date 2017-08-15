@@ -74,7 +74,7 @@ error: command SEARCH illegal in state AUTH, only allowed in states SELECTED
 2. 如果使用网易邮箱，密码应该是客户端授权码；
 3. 如果使用网易邮箱，还需开启未认证客户端的使用权限。
 
-请详细参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节配置好邮箱。
+请详细参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E7%BD%91%E6%98%93%E9%82%AE%E7%AE%B1%E8%AF%B4%E6%98%8E) 一节配置好邮箱。
 
 * 启动后报下面这样的错误：![](http://onmw7y6f4.bkt.clouddn.com/6B78F63BD70AAE479C11EDCEADA45306.jpg)
 
