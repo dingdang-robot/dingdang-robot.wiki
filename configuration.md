@@ -75,10 +75,13 @@ snowboy:
     sensitivity: "0.5"  # 敏感度
 
 # 聊天机器人
-# http://www.tuling123.com
 robot: tuling  # 目前支持 tuling 和 emotibot
+
+# http://www.tuling123.com
 tuling:  # 图灵机器人
     tuling_key: '填写你的图灵机器人API Key'
+
+# http://botfactory.emotibot.com/
 emotibot:  # emotibot
     appid: '填写你的 emotibot appid'
     active_mode: true  # 是否主动说更多点话
