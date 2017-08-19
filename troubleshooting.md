@@ -80,6 +80,25 @@ error: command SEARCH illegal in state AUTH, only allowed in states SELECTED
 
 答：/home/pi/.dingdang/profile.yml 格式错误。请检查你的内容是不是破坏了YAML格式要求。
 
+* 启动后报如下错误：
+
+```
+Traceback (most recent call last):
+File "dingdang.py", line 16, in 
+from client.conversation import Conversation
+File "/home/kevin/dingdang/client/conversation.py", line 6, in 
+from drivers.pixels import pixels
+File "/home/kevin/dingdang/client/drivers/pixels.py", line 124, in 
+pixels = Pixels()
+File "/home/kevin/dingdang/client/drivers/pixels.py", line 21, in init
+self.dev = apa102.APA102(num_led=self.PIXELS_N)
+File "/home/kevin/dingdang/client/drivers/apa102.py", line 90, in init
+self.spi.open(bus, device) # Open SPI port 0, slave device (CS) 1
+IOError: [Errno 2] No such file or directory
+```
+
+答：`raspi-config` 进入树莓派设置，然后进入 `Interfacing Options` ，开启 SPI ，以支持控制 LED 灯。
+
 * 微信登录成功了，但发出的指令没有任何响应。
 
 答：发给微信里自己的微信账号，而不是发给文件传输助手。比如，你的微信昵如果是“赵日天”，那么就找到“赵日天”这个微信号，进去发信息。
