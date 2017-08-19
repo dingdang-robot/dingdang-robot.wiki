@@ -326,7 +326,7 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 1. 创建 /home/pi/.dingdang 到 /root/.dingdang 的软链接：
 
 ``` sh
-ln -s /home/pi/.dingdang /root/.dingdang
+ln -s /home/pi/.dingdang /root/
 ```
 
 2. 在 /home/pi 目录下新建一个启动脚本 dingdang.sh ，内容为：
