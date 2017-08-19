@@ -22,6 +22,7 @@ robot_name_cn: '叮当'
 first_name: '伟洲'
 last_name: '潘'
 timezone: HKT
+location: '深圳'
 
 # 是否接入微信
 wechat: true
@@ -75,9 +76,12 @@ snowboy:
 
 # 聊天机器人
 # http://www.tuling123.com
-robot: tuling
-tuling:
+robot: tuling  # 目前支持 tuling 和 emotibot
+tuling:  # 图灵机器人
     tuling_key: '填写你的图灵机器人API Key'
+emotibot:  # emotibot
+    appid: '填写你的 emotibot appid'
+    active_mode: true  # 是否主动说更多点话
 
 # 邮箱
 # 如果使用网易邮箱，还需设置允许第三方客户端收发邮件
