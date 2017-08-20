@@ -107,6 +107,15 @@ IOError: [Errno 2] No such file or directory
 
 答：应该使用 tmux 或 screen 或 nohup 等终端复用工具来挂机。
 
+* 开启微信接入功能后，Ctrl-C 关闭不了叮当，怎么办？
+
+答：Ctrl-C 关闭不了是微信接入模块　wxbot 的问题。解决办法是多开一个终端然后执行如下命令：
+
+``` sh
+ps auwx | grep dingdang  # 查看dingdang的PID号
+kill -9 PID号
+```
+
 * OpenFST 编译好久啊。
 
 答：耐心等待。
