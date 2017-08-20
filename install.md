@@ -61,6 +61,8 @@ watch -n 5 pkill -USR1 ^dd$  # 可能会需要root权限
 
 使用镜像安装叮当是一种更为省事的选择。不过，如果你希望从头开始搭建叮当的环境，或者自己已经搭建了 Raspbian 下的各种环境，不想为了叮当而重新搭建一遍，那么可以选择使用手动安装的方式。
 
+> 注意：为了照顾主要的树莓派用户，下面提及用户目录都是 /home/pi 。如果你是在其他系统下安装，那么用户目录就应该改成你对应的目录。例如 /home/myname 。
+
 ### 安装 Raspbian 
 
 使用上面介绍的类似方式，到 http://downloads.raspberrypi.org/raspbian_latest 下载最新的 Raspbian 系统，刷入 SD 卡中。
