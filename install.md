@@ -96,12 +96,12 @@ sudo easy_install pip
 
 ``` sh
 git clone https://github.com/wzpan/dingdang-robot.git dingdang
+cd dingdang
 ```
 
 如果使用的是 ReSpeaker 2-Mics Array HAT 作为麦克风阵列开发板，推荐把代码切换到 `respeaker` 分支（如果是其他麦克风则跳过这一步）：
 
 ``` sh
-cd dingdang
 git checkout respeaker
 ```
 
