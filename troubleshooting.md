@@ -99,6 +99,15 @@ IOError: [Errno 2] No such file or directory
 
 答：`raspi-config` 进入树莓派设置，然后进入 `Interfacing Options` ，开启 SPI ，以支持控制 LED 灯。
 
+* 和叮当交互时报如下错误：
+
+```
+CRITICAL:client.tts:Baidu TTS failed with response: u'authentication failed'.
+```
+
+答：请确保您已创建了百度语音的应用，并申请了语音识别和语音合成两个功能（两个都要！），并且准确填写了 API Key 和 API Secret 。
+
+
 * 微信登录成功了，但发出的指令没有任何响应。
 
 答：发给微信里自己的微信账号，而不是发给文件传输助手。比如，你的微信昵如果是“赵日天”，那么就找到“赵日天”这个微信号，进去发信息。
@@ -119,10 +128,6 @@ kill -9 PID号
 * OpenFST 编译好久啊。
 
 答：耐心等待。
-
-* 叮当主动聆听或者说话功能工作不正常，提示 Authentication Failed。
-
-答：请确保您已创建了百度语音的应用，申请了语音识别和语音合成两个功能，并且准确填写了 API Key 和 API Secret 。
 
 * 叮当总是过快结束主动聆听。
 
