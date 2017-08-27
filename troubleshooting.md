@@ -118,7 +118,7 @@ CRITICAL:client.tts:Baidu TTS failed with response: u'authentication failed'.
 
 * 开启微信接入功能后，Ctrl-C 关闭不了叮当，怎么办？
 
-答：Ctrl-C 关闭不了是微信接入模块 wxbot 的问题。解决办法是多开一个终端然后执行如下命令：
+答：Ctrl-C 关闭不了是微信接入模块 wxbot 的问题。解决办法是 Ctrl-Z 退出当前会话，然后执行如下命令：
 
 ``` sh
 ps auwx | grep dingdang  # 查看dingdang的PID号
