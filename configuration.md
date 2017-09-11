@@ -47,21 +47,25 @@ do_not_bother:
     since: 23    # 开始时间
     till: 9      # 结束时间，如果比 since 小表示第二天
 
-# TTS 服务配置
-tts_engine: baidu-tts
+# 语音合成服务配置
+# 可选值：
+# baidu-tts     - 百度语音识别
+# iflytek-tts   - 讯飞语音合成
+tts_engine: iflytek-tts
 
 # STT 服务配置
-stt_engine: baidu-stt
+# 可选值：
+# sphinx        - pocketsphinx离线识别引擎（需训练，参考修改唤醒词教程）
+# baidu-stt     - 百度在线语音识别
+# iflytek-stt   - 讯飞语音识别
+# ali-stt       - 阿里语音识别
+stt_engine: ali-stt
 
-# 百度语音服务
-# http://yuyin.baidu.com/
-baidu_yuyin:
-    api_key: '填写你的百度应用的API Key'
-    secret_key: '填写你的百度应用的Secret Key'
-    per: 0  # 发音人选择 0：女生；1：男生；3：度逍遥；4：度丫丫
-
-# 唤醒SST引擎
-stt_passive_engine: sphinx # 如果要使用 snowboy，改为 snowboy-stt
+# 离线唤醒 SST 引擎
+# 可选值：
+# sphinx        - pocketspinx离线唤醒                                                                                                                                           
+# snowboy-stt   - snowboy离线唤醒
+stt_passive_engine: sphinx
 
 # pocketsphinx 唤醒SST引擎（默认）
 pocketsphinx:
@@ -74,15 +78,44 @@ snowboy:
     model: '/home/pi/dingdang/client/snowboy/dingdangdingdang.pmdl'  # 唤醒词模型
     sensitivity: "0.5"  # 敏感度
 
-# 聊天机器人
-robot: tuling  # 目前支持 tuling 和 emotibot
+# 百度语音服务
+# http://yuyin.baidu.com/
+baidu_yuyin:
+    api_key: '填写你的百度应用的API Key'
+    secret_key: '填写你的百度应用的Secret Key'
+    per: 0  # 发音人选择 0：女生；1：男生；3：度逍遥；4：度丫丫
 
+# 讯飞语音服务
+# api_id 及 api_key 需前往
+# http://aiui.xfyun.cn/webApi
+# 注册获取，仅使用语音合成无需注册
+iflytek_yuyin:
+    api_id: '592102e2'
+    api_key: ''
+    vid: '67100' #语音合成选项： 60120为小桃丸 67100为颖儿 60170为萌小新
+
+# 阿里云语音
+# ak_id及ak_secret需前往
+# https://data.aliyun.com/product/nls
+# 注册获取
+ali_yuyin:
+    ak_id: 'LTAITXKTFiPu0Dob'
+    ak_secret: 'znSe4BqQeoaXVF56C56BBP4FIeGhfz'
+
+# 聊天机器人
+# 可选值：
+# tuling    - 图灵机器人
+# emotibot  - 小影机器人
+robot: tuling
+
+# 图灵机器人
 # http://www.tuling123.com
-tuling:  # 图灵机器人
+tuling:
     tuling_key: '填写你的图灵机器人API Key'
 
+# 小影机器人
 # http://botfactory.emotibot.com/
-emotibot:  # emotibot
+emotibot:
     appid: '填写你的 emotibot appid'
     active_mode: true  # 是否主动说更多点话
 
