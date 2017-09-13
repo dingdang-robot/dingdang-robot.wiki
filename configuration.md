@@ -92,8 +92,8 @@ baidu_yuyin:
 # http://aiui.xfyun.cn/webApi
 # 注册获取（注意创建的是WebAPI应用），仅使用语音合成无需注册
 iflytek_yuyin:
-    api_id: '592102e2'
-    api_key: ''
+    api_id: '填写你的讯飞应用的Api ID'
+    api_key: '填写你的讯飞应用的Api Key'
     vid: '67100' #语音合成选项： 60120为小桃丸 67100为颖儿 60170为萌小新
 
 # 阿里云语音
@@ -101,8 +101,8 @@ iflytek_yuyin:
 # https://data.aliyun.com/product/nls
 # 注册获取
 ali_yuyin:
-    ak_id: 'LTAITXKTFiPu0Dob'
-    ak_secret: 'znSe4BqQeoaXVF56C56BBP4FIeGhfz'
+    ak_id: '填写你的阿里云应用的AcessKey ID'
+    ak_secret: '填写你的阿里云应用的AcessKey Secret'
     voice_name: 'xiaoyun' #xiaoyun为女生，xiaogang为男生
 
 # 聊天机器人
