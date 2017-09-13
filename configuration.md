@@ -103,6 +103,7 @@ iflytek_yuyin:
 ali_yuyin:
     ak_id: 'LTAITXKTFiPu0Dob'
     ak_secret: 'znSe4BqQeoaXVF56C56BBP4FIeGhfz'
+    voice_name: 'xiaoyun' #xiaoyun为女生，xiaogang为男生
 
 # 聊天机器人
 # 可选值：
