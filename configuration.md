@@ -51,7 +51,8 @@ do_not_bother:
 # 可选值：
 # baidu-tts     - 百度语音识别
 # iflytek-tts   - 讯飞语音合成
-tts_engine: iflytek-tts
+# ali-tts       - 阿里语音合成
+tts_engine: ali-tts
 
 # STT 服务配置
 # 可选值：
