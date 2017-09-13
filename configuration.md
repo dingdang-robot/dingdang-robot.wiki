@@ -90,7 +90,7 @@ baidu_yuyin:
 # 讯飞语音服务
 # api_id 及 api_key 需前往
 # http://aiui.xfyun.cn/webApi
-# 注册获取，仅使用语音合成无需注册
+# 注册获取（注意创建的是WebAPI应用），仅使用语音合成无需注册
 iflytek_yuyin:
     api_id: '592102e2'
     api_key: ''
