@@ -129,6 +129,14 @@ sudo apt-get install sox  # 用于播放音乐
 sudo apt-get install libsox-fmt-mp3 # 添加 sox 的 mp3 格式支持
 ```
 
+### 安装 TaskWarrior
+
+用于日程提醒：
+
+``` sh
+sudo apt-get install taskwarrior
+```
+
 ### 安装 PocketSphinx 离线STT引擎
 
 PocketSphinx 是叮当所使用的离线STT引擎，用于离线唤醒。要使用它总共需要安装如下一些程序：
