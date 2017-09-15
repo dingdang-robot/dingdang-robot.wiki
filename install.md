@@ -131,11 +131,9 @@ sudo apt-get install libsox-fmt-mp3 # 添加 sox 的 mp3 格式支持
 
 ### 安装 TaskWarrior
 
-用于日程提醒：
+用于日程提醒。软件源自带的版本较老，不支持时间粒度的提醒。因此需编译安装：
 
-``` sh
-sudo apt-get install taskwarrior
-```
+TODO
 
 ### 安装 PocketSphinx 离线STT引擎
 
