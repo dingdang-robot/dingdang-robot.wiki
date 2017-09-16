@@ -56,9 +56,12 @@ aplay temp.wav # 播放录音看看效果
 sudo alsactl --file=asound.state store
 ```
 
-## 开机音量重置问题
+为了避免开机音量被重置，可以将 asound.state 文件拷至 /var/lib/alsa 目录下：
 
-如果遇到开机音量重置的问题，可以参考 [设置开机启动](https://github.com/wzpan/dingdang-robot/wiki/configuration#设置开机启动) 教程，设置开机后读取已保存的音量设置。
+``` sh
+sudo cp asound.state /var/lib/alsa/
+```
+
 
 ## 其他技巧
 
