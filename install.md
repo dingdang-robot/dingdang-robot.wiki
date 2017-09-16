@@ -148,6 +148,12 @@ sudo make install
 sudo apt-get install cmake uuid-dev
 ```
 
+完成后创建一个 .taskrc 文件用来记录日程：
+
+```
+touch /home/pi/.taskrc
+```
+
 ### 安装 PocketSphinx 离线STT引擎
 
 PocketSphinx 是叮当所使用的离线STT引擎，用于离线唤醒。要使用它总共需要安装如下一些程序：
@@ -276,7 +282,11 @@ python dingdang.py
 
 ## 安装后续
 
-1. （针对树莓派镜像安装用户）如果树莓派还没连接网路，先连接网络。把安装好叮当的 TF 卡通过读卡器插入到你的电脑，然后找到那张卡里头的 etc/wpa_supplicant/wpa_supplicant.conf ，用编辑器打开：
+1. （针对树莓派镜像安装用户）如果树莓派还没连接网路，先连接网络。
+
+如果您有显示器，可以[设置一下树莓派的 HDMI](http://www.jianshu.com/p/1b5f21fbb928)，连接树莓派和显示器，然后启动树莓派，进入树莓派的图形系统界面里设置网络。
+
+如果您有装有 Linux 系统的电脑，把安装好叮当的 TF 卡通过读卡器插入到你的电脑，然后找到那张卡里头的 etc/wpa_supplicant/wpa_supplicant.conf ，用编辑器打开：
 
     ``` sh
     sudo EDITOR wpa_supplicant.conf  # EDITOR 请换成您熟悉的编辑器
