@@ -428,6 +428,12 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 ln -s /home/pi/.dingdang /root/
 ```
 
+如果有使用 TaskWarrior 日程提醒，也把日程文件 .taskrc 软链接到 /root 里头：
+
+``` sh
+sudo ln -s /home/pi/.taskrc /root/.taskrc
+```
+
 2. 在 /home/pi 目录下新建一个启动脚本 dingdang.sh ，内容为：
 
 ``` sh
