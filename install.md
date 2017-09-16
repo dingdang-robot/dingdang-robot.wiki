@@ -84,7 +84,7 @@ sudo raspi-config
 ``` sh
 sudo apt-get update
 sudo apt-get upgrade --yes
-sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad cmake uuid-dev --yes
+sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad cmake uuid-dev fswebcam --yes
 sudo easy_install pip
 ```
 
