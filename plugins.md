@@ -103,9 +103,16 @@ camera:
     count_down: 3           # 倒计时（秒），仅当开启倒计时时有效
     sendToUser: true        # 拍完照是否发送到邮箱/微信
     sound: true             # 是否有拍照音效
+    usb_camera: false              # 是否是 USB 摄像头
 ```
 
-# SendQR
+如果是 USB 摄像头，还需要确保安装了 fswebcam ：
+
+``` sh
+sudo apt-get install fswebcam
+```
+
+## SendQR
 
 要求叮当发送微信登录二维码到用户邮箱（方便远程微信登录）。
 
