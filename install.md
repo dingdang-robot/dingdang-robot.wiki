@@ -84,7 +84,7 @@ sudo raspi-config
 ``` sh
 sudo apt-get update
 sudo apt-get upgrade --yes
-sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad --yes
+sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad cmake uuid-dev --yes
 sudo easy_install pip
 ```
 
@@ -131,9 +131,22 @@ sudo apt-get install libsox-fmt-mp3 # 添加 sox 的 mp3 格式支持
 
 ### 安装 TaskWarrior
 
-用于日程提醒。软件源自带的版本较老，不支持时间粒度的提醒。因此需编译安装：
+用于日程提醒。软件源自带的版本较老，不支持时间粒度的提醒。因此需编译安装较新的 2.5.1 版本：
 
-TODO
+``` sh
+cd $HOME
+wget https://taskwarrior.org/download/task-2.5.1.tar.gz
+tar xzvf task-2.5.1.tar.gz
+cmake -DCMAKE_BUILD_TYPE=release . -DENABLE_SYNC=OFF
+make
+sudo make install
+```
+
+如果提示找不到 `cmake` 或者 `uuid`，则需要安装一下：
+
+``` sh
+sudo apt-get install cmake uuid-dev
+```
 
 ### 安装 PocketSphinx 离线STT引擎
 
