@@ -137,6 +137,7 @@ sudo apt-get install libsox-fmt-mp3 # 添加 sox 的 mp3 格式支持
 cd $HOME
 wget https://taskwarrior.org/download/task-2.5.1.tar.gz
 tar xzvf task-2.5.1.tar.gz
+cd task-2.5.1
 cmake -DCMAKE_BUILD_TYPE=release . -DENABLE_SYNC=OFF
 make
 sudo make install
