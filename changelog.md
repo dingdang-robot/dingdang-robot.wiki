@@ -33,7 +33,7 @@
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [dingdang-2017-8-13.img.gz](https://share.weiyun.com/ca5a6c9e8a31ed86dd1ff602e5a1d62b) | [0.1.11](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.11) | 371ea0f57670c04a39186be45120b02d | [备选百度云下载地址](http://pan.baidu.com/s/1slLQLyd) （密码：23w8） |
+| [dingdang-2017-8-13.img.gz](https://share.weiyun.com/ca5a6c9e8a31ed86dd1ff602e5a1d62b) | [0.1.11](https://github.com/wzpan/dingdang-robot/releases/tag/v0.1.11) | 371ea0f57670c04a39186be45120b02d | [备选百度云下载地址](http://pan.baidu.com/s/1slLQLyd) （密码：23w8） [备选钉盘下载地址](https://space.dingtalk.com/s/gwHN4rkCzhPON_0D2gAgNjMwNTQ2YThjN2U2NGUyZmI3Y2EwMTNlMWExNGM2ODQ) (密码：hhAN)|
 | [dingdang-2017-8-13-respeaker.img.gz](https://share.weiyun.com/eebc7fba68875923a683613cdb08bb97) | [respeaker-v0.1.0](https://github.com/wzpan/dingdang-robot/releases/tag/respeaker-v0.1.0) | 8bbae750a18920d2b122da0b0ad2b1b0 | [备选百度云下载地址](http://pan.baidu.com/s/1boR2KDx) （密码：i07y） |
 
 ## <del>dingdang-2017-6-11.img（已过时）</del>
