@@ -17,5 +17,6 @@
   - 语音开电视（by @yunxiyinzhe）：http://v.youku.com/v_show/id_XMzA0MTAwODY1Mg==.html
 * 魔镜：
   - 叮当结合魔镜的炫酷展示（by @musistudio）：http://v.youku.com/v_show/id_XMzA0NjgwNTYyOA==.html?spm=a2h3j.8428770.3416059.1
+* 接入微软小冰（by @musistudio）：http://owu9xaknb.bkt.clouddn.com/xaioice.mp3
 
 如果您有更酷的演示视频，欢迎邮件告知我，添加进这个列表中。
