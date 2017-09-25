@@ -13,8 +13,8 @@
 * 使用微信控制机器人：http://v.youku.com/v_show/id_XMjc3OTcyOTE1Mg==.html?spm=a2h3j.8428770.3416059.1
 * 控制家电：
   - 控制小米电风扇：http://t.cn/RK05OV8
-  - 语音开关灯（by @Deschanel）：http://v.youku.com/v_show/id_XMzA0MTAwNzA0OA==.html
-  - 语音开电视（by @Deschanel）：http://v.youku.com/v_show/id_XMzA0MTAwODY1Mg==.html
+  - 语音开关灯（by @yunxiyinzhe）：http://v.youku.com/v_show/id_XMzA0MTAwNzA0OA==.html
+  - 语音开电视（by @yunxiyinzhe）：http://v.youku.com/v_show/id_XMzA0MTAwODY1Mg==.html
 * 魔镜：
   - 叮当结合魔镜的炫酷展示（by @musistudio）：coming soon
 
