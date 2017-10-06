@@ -182,9 +182,13 @@ homeassistant:
 ``` 
 
 ### HomeAssistant配置
-    configuration.yaml相同目录下添加customize.yaml并include进配置文件。
-    查看状态类的设备(传感器等)将命令写成list；控制类的设备命令写成dict，控制命令为key，动作为value。
-如下我的部分配置
+
+configuration.yaml相同目录下添加customize.yaml并include进配置文件。
+
+查看状态类的设备(传感器等)将命令写成list；控制类的设备命令写成dict，控制命令为key，动作为value。
+
+如下是示例的部分配置：
+
 ``` yml
 sensor.tempareture:
   friendly_name: "环境温度"
