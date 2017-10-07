@@ -105,6 +105,7 @@ ali_yuyin:
     ak_id: '填写你的阿里云应用的AcessKey ID'
     ak_secret: '填写你的阿里云应用的AcessKey Secret'
     voice_name: 'xiaoyun' #xiaoyun为女生，xiaogang为男生
+    url: 'http://api.musiiot.top/stt.php' # 白名单ip中转服务器（可选）
 
 # 聊天机器人
 # 可选值：
