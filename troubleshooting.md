@@ -1,8 +1,31 @@
 # 常见问题自助
 
-* 叮当镜像的账户和密码是什么？
+* [启动报错](#启动报错)
+* [更新报错](#更新报错)
+* [账户密码](#账户密码)
 
-答：默认的账户和密码和 Raspbian 系统相同。账户名为 pi，密码为 raspberry。
+## 启动报错
+
+* 启动后报错：
+
+```
+Traceback (most recent call last):
+  File "dingdang/dingdang.py", line 191, in <module>
+    app.run()
+  File "dingdang/dingdang.py", line 157, in run
+    conversation.handleForever()
+  File "/home/pi/dingdang/client/conversation.py", line 65, in handleForever
+    threshold, transcribed = self.mic.passiveListen(self.persona)
+  File "/home/pi/dingdang/client/mic.py", line 143, in passiveListen
+    frames_per_buffer=CHUNK)
+  File "/usr/lib/python2.7/dist-packages/pyaudio.py", line 747, in open
+    stream = Stream(self, *args, **kwargs)
+  File "/usr/lib/python2.7/dist-packages/pyaudio.py", line 442, in __init__
+    self._stream = pa.open(**arguments)
+IOError: [Errno Invalid input device (no default output device)] -9996
+```
+
+答：同时打开了多个叮当，而声卡已被之前的叮当进程占用导致。把叮当进程都结束了，再重新启动叮当即可。
 
 * 启动后报如下错误：![](http://onmw7y6f4.bkt.clouddn.com/vocabularies.png)
 
@@ -99,18 +122,13 @@ IOError: [Errno 2] No such file or directory
 
 答：`raspi-config` 进入树莓派设置，然后进入 `Interfacing Options` ，开启 SPI ，以支持控制 LED 灯。
 
-* 和叮当交互时报如下错误：
+## 账户密码
 
-```
-CRITICAL:client.tts:Baidu TTS failed with response: u'authentication failed'.
-```
+* 叮当镜像的账户和密码是什么？
 
-答：请确保您已创建了百度语音的应用，并申请了语音识别和语音合成两个功能（两个都要！），并且准确填写了 API Key 和 API Secret 。
+答：默认的账户和密码和 Raspbian 系统相同。账户名为 pi，密码为 raspberry。
 
-
-* 微信登录成功了，但发出的指令没有任何响应。
-
-答：发给微信里自己的微信账号，而不是发给文件传输助手。比如，你的微信昵如果是“赵日天”，那么就找到“赵日天”这个微信号，进去发信息。
+## 使用问题
 
 * 关了终端后叮当就不工作了，怎么办？
 
@@ -124,6 +142,18 @@ CRITICAL:client.tts:Baidu TTS failed with response: u'authentication failed'.
 ps auwx | grep dingdang  # 查看dingdang的PID号
 kill -9 PID号
 ```
+
+* 和叮当交互时报如下错误：
+
+```
+CRITICAL:client.tts:Baidu TTS failed with response: u'authentication failed'.
+```
+
+答：请确保您已创建了百度语音的应用，并申请了语音识别和语音合成两个功能（两个都要！），并且准确填写了 API Key 和 API Secret 。
+
+* 微信登录成功了，但发出的指令没有任何响应。
+
+答：发给微信里自己的微信账号，而不是发给文件传输助手。比如，你的微信昵如果是“赵日天”，那么就找到“赵日天”这个微信号，进去发信息。
 
 * OpenFST 编译好久啊。
 
