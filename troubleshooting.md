@@ -3,6 +3,7 @@
 * [启动报错](#启动报错)
 * [更新报错](#更新报错)
 * [账户密码](#账户密码)
+* [使用问题](#使用问题)
 
 ## 启动报错
 
@@ -121,6 +122,40 @@ IOError: [Errno 2] No such file or directory
 ```
 
 答：`raspi-config` 进入树莓派设置，然后进入 `Interfacing Options` ，开启 SPI ，以支持控制 LED 灯。
+
+## 更新报错
+
+`git pull` 更新的时候提示类似如下错误：
+
+```
+error： Your local changes to the following files would be overwritten by merge:
+    XXXX.py
+Please, commit your changes or stash them before you can merge.
+Aborting
+```
+
+出这个问题的原因是你已经修改了叮当工程中的文件，而在你提交或者回滚这些改动前，git 不允许你直接更新代码，否则可能会导致冲突。
+
+首先应该先检查下你做了什么东西：
+
+``` sh
+git diff
+```
+
+如果没有什么重要改动，可以先回滚一下：
+
+``` sh
+git reset --hard HEAD
+```
+
+如果改动很重要，希望保留，可以提交它：
+
+``` sh
+git add XXX.py # 你改动的文件
+git commit
+```
+
+然后就可以试试 `git pull` 了。如果遇到冲突，可以参考 [这篇教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000/001375840202368c74be33fbd884e71b570f2cc3c0d1dcf000) 解决下冲突。
 
 ## 账户密码
 
