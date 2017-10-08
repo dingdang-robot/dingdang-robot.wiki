@@ -198,6 +198,8 @@ CRITICAL:client.tts:Baidu TTS failed with response: u'authentication failed'.
 
 答：当使用较差的麦克风时，麦克风听到的声音小，容易判断为没说话而过快结束聆听。可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L297) 里的 0.8 这个值设置小一些，使结束聆听的条件变得更苛刻一点，从而延长聆听时间。如果没有这个问题，则不建议修改本值，以避免说完话后还要等一段时间才能结束聆听。
 
+如果换了各种值都还不行，说明麦克风质量太差。建议更换为阵列麦克风。
+
 * 叮当的唤醒词误判率很高。
 
 答：使用长一点的唤醒词可以减少误判。例如，我亲测 PocketSphinx + 唤醒词 “HEYDINGDANG” 的误判率就比较低。另外，如果使用 ReSpeaker 2-Mics Pi HAT开发板，可以利用开发板上的开关，在不需要交互时临时禁用麦克风。方法见 [ReSpeaker-Switcher](https://github.com/wzpan/ReSpeaker-Switcher)。
