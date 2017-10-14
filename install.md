@@ -283,16 +283,7 @@ python dingdang.py
 
 ## 安装后续
 
-1. （针对树莓派镜像安装用户）如果树莓派还没连接网路，先连接网络。
-
-如果您有显示器，可以[设置一下树莓派的 HDMI](http://www.jianshu.com/p/1b5f21fbb928)，连接树莓派和显示器，然后启动树莓派，进入树莓派的图形系统界面里设置网络。
-
-如果您有装有 Linux 系统的电脑，把安装好叮当的 TF 卡通过读卡器插入到你的电脑，然后找到那张卡里头的 etc/wpa_supplicant/wpa_supplicant.conf ，用编辑器打开：
-
-    ``` sh
-    sudo EDITOR wpa_supplicant.conf  # EDITOR 请换成您熟悉的编辑器
-    ```
-然后把 `ssid` 和 `password` 改成您的网络的 SSID 和密码即可。完成后可以取出 TF 卡插回树莓派中。
+1. 让树莓派连接网络及开启 SSH ：参考 [这篇文章](http://shumeipai.nxez.com/2017/09/13/raspberry-pi-network-configuration-before-boot.html) ，让树莓派连接网络并开启 SSH 。
 
 2. 终端执行 `raspi-config` 进入树莓派命令，进入 Advanced Options ，开启 Expand File System，扩展您的 Micro-SD 卡空间（否则刷完只有 8G 容量）。使用 Respeaker 2-Mics Pi HAT 的用户，还推荐进入 Interfacing Options ，开启 SPI ，以支持控制 LED 灯。
 3. 参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节，完成配置。
