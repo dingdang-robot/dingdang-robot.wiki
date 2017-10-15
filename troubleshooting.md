@@ -196,7 +196,30 @@ CRITICAL:client.tts:Baidu TTS failed with response: u'authentication failed'.
 
 * 叮当总是过快结束主动聆听。
 
-答：当使用较差的麦克风时，麦克风听到的声音小，容易判断为没说话而过快结束聆听。可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L297) 里的 0.8 这个值设置小一些，使结束聆听的条件变得更苛刻一点，从而延长聆听时间。如果没有这个问题，则不建议修改本值，以避免说完话后还要等一段时间才能结束聆听。
+答：首先尝试更新到最新版本的 dingdang 。如果问题依然存在，看看是否有报如下错误：
+
+``` 
+ERROR:client.mic:read() got an unexpected keyword argument 'exception_on_overflow'
+ERROR:client.mic:read() got an unexpected keyword argument 'exception_on_overflow'
+ERROR:client.mic:read() got an unexpected keyword argument 'exception_on_overflow'
+ERROR:client.mic:read() got an unexpected keyword argument 'exception_on_overflow'
+```
+
+如果有这种错误，那么请去掉 [dingdang/client/mic.py 中第 295 行](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L295) 附近的 `, exception_on_overflow=False` 变量设置：
+
+``` py
+data = stream.read(CHUNK, exception_on_overflow=False)
+```
+
+改成：
+
+``` py
+data = stream.read(CHUNK)
+```
+
+这个问题是因为老版本的 PyAudio 并没有 exception_on_overflow 参数导致。
+
+当使用较差的麦克风时，麦克风听到的声音小，容易判断为没说话而过快结束聆听。可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L297) 里的 0.8 这个值设置小一些，使结束聆听的条件变得更苛刻一点，从而延长聆听时间。如果没有这个问题，则不建议修改本值，以避免说完话后还要等一段时间才能结束聆听。
 
 如果换了各种值都还不行，说明麦克风质量太差。建议更换为阵列麦克风。
 
