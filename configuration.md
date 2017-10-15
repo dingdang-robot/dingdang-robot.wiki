@@ -71,8 +71,7 @@ stt_passive_engine: sphinx
 
 # pocketsphinx 唤醒SST引擎（默认）
 pocketsphinx:
-    fst_model: '/home/pi/g014b2b/g014b2b.fst'                              
-    hmm_dir: '/usr/share/pocketsphinx/model/hmm/en_US/hub4wsj_sc_8k' #optional
+    fst_model: '/home/pi/g014b2b/g014b2b.fst'
 
 # snowboy 唤醒SST引擎（可选）
 # https://snowboy.kitt.ai/dashboard
