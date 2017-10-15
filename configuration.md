@@ -96,6 +96,7 @@ iflytek_yuyin:
     api_id: '填写你的讯飞应用的Api ID'
     api_key: '填写你的讯飞应用的Api Key'
     vid: '67100' #语音合成选项： 60120为小桃丸 67100为颖儿 60170为萌小新
+    url: 'http://api.musiiot.top/stt.php' # 白名单ip中转服务器（可选）
 
 # 阿里云语音
 # ak_id及ak_secret需前往
@@ -105,7 +106,6 @@ ali_yuyin:
     ak_id: '填写你的阿里云应用的AcessKey ID'
     ak_secret: '填写你的阿里云应用的AcessKey Secret'
     voice_name: 'xiaoyun' #xiaoyun为女生，xiaogang为男生
-    url: 'http://api.musiiot.top/stt.php' # 白名单ip中转服务器（可选）
 
 # 聊天机器人
 # 可选值：
