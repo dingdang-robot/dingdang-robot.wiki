@@ -239,7 +239,7 @@ sudo make install # come back after a really long time
 ``` sh
 cd m2m-aligner-1.2/
 sudo make
-sudo cp ~/m2m-aligner-1.2/m2m-aligner /usr/local/bin/m2m-aligner
+sudo cp m2m-aligner /usr/local/bin/m2m-aligner
 ```
 
 编译安装 MITLMT：
