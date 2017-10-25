@@ -28,6 +28,11 @@ location: '深圳'
 # 是否接入微信
 wechat: true
 
+# 当微信发送语音时，是直接播放语音还是执行语音命令？
+# true：直接播放
+# false：执行语音命令（只支持百度STT，其他两种STT识别不准）
+wechat_echo: false
+
 # 当有邮件时，是否朗读邮件标题
 read_email_title: true
 
