@@ -84,7 +84,7 @@ sudo raspi-config
 ``` sh
 sudo apt-get update
 sudo apt-get upgrade --yes
-sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad cmake uuid-dev fswebcam --yes
+sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio-dev python-pyaudio libatlas-base-dev python-pymad cmake uuid-dev fswebcam libav-tools --yes
 sudo easy_install pip
 ```
 
@@ -167,10 +167,10 @@ PocketSphinx 是叮当所使用的离线STT引擎，用于离线唤醒。要使�
 
 #### 安装 Sphinxbase/Pocketsphinx
 
-Jessie 已经包含了 PocketSphinx 的源，可以先装预编译的版本：
+Stretch 已经包含了 PocketSphinx 的源，可以先装预编译的版本：
 
 ``` sh
-sudo apt-get install pocketsphinx  # for Jessie
+sudo apt-get install pocketsphinx  # for stretch
 ```
 
 如果是 Ubuntu 系统，则应该安装另一个包：
@@ -211,7 +211,7 @@ cd ..
 先下载源码：
 
 ``` sh
-wget http://distfiles.macports.org/openfst/openfst-1.3.4.tar.gz
+wget http://distfiles.macports.org/openfst/openfst-1.4.1.tar.gz
 wget https://github.com/mitlm/mitlm/releases/download/v0.4.1/mitlm_0.4.1.tar.gz
 wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/m2m-aligner/m2m-aligner-1.2.tar.gz
 wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/phonetisaurus/is2013-conversion.tgz
@@ -221,7 +221,7 @@ wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google
 
 ``` sh
 tar -xvf m2m-aligner-1.2.tar.gz
-tar -xvf openfst-1.3.4.tar.gz
+tar -xvf openfst-1.4.1.tar.gz
 tar -xvf is2013-conversion.tgz
 tar -xvf mitlm_0.4.1.tar.gz
 ```
@@ -229,7 +229,7 @@ tar -xvf mitlm_0.4.1.tar.gz
 编译安装 OpenFST：
 
 ``` sh
-cd openfst-1.3.4/
+cd openfst-1.4.1/
 sudo ./configure --enable-compact-fsts --enable-const-fsts --enable-far --enable-lookahead-fsts --enable-pdt
 sudo make install # come back after a really long time
 ```
