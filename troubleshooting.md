@@ -22,8 +22,8 @@
 
 手动安装遇到问题，同样按照上述思路先找答案，也可以观看手动安装视频检视下自己漏了什么。
 
-* 视频地址：http://v.youku.com/v_show/id_XMzA5NjY1OTU0MA==.html?spm=a2h3j.8428770.3416059.1
-* 密码：dingdang123
+    - 视频地址：http://v.youku.com/v_show/id_XMzA5NjY1OTU0MA==.html?spm=a2h3j.8428770.3416059.1
+    - 密码：dingdang123
 
 * 能跟我解释下整个工程的代码吗？
 
