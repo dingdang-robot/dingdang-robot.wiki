@@ -20,9 +20,7 @@
 
 镜像安装遇到问题，请先看文档，再到 [论坛](http://bbs.hahack.com) 和 [issue](http://github.com/wzpan/dingdang-robot/issues) 上找是否有类似问题，如果没有找到，再到群里提问。
 
-手动安装遇到问题，同样按照上述思路先找答案，也可以观看手动安装视频检视下自己漏了什么。
-  - 视频地址：http://v.youku.com/v_show/id_XMzA5NjY1OTU0MA==.html?spm=a2h3j.8428770.3416059.1
-  - 密码：dingdang123
+手动安装遇到问题，同样按照上述思路先找答案，也可以观看[手动安装视频(密码：dingdang123)](http://v.youku.com/v_show/id_XMzA5NjY1OTU0MA==.html?spm=a2h3j.8428770.3416059.1)检视下自己漏了什么。
 
 * 能跟我解释下整个工程的代码吗？
 
