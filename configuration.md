@@ -95,11 +95,11 @@ baidu_yuyin:
 # api_id 及 api_key 需前往
 # http://aiui.xfyun.cn/webApi
 # 注册获取（注意创建的是WebAPI应用），仅使用语音合成无需注册
-# 然后将树莓派的ip地址添加进ip白名单
+# 然后将主板的ip地址添加进ip白名单（建议使用中转服务器的ip地址）
 iflytek_yuyin:
     api_id: '填写你的讯飞应用的Api ID'
-    api_key: '填写你的讯飞应用的Api Key'
-    vid: '67100' #语音合成选项： 60120为小桃丸 67100为颖儿 60170为萌小新
+    api_key: '填写你的讯飞应用的Api Key'  # 没看到这个说明不是注册的WebAPI应用，请改注册个WebAPI应用
+    vid: '67100' #语音合成选项： 60120为小桃丸 67100为颖儿 60170为萌小新 更多音色见wiki
     url: 'http://api.musiiot.top/stt.php' # 白名单ip中转服务器（可选）
 
 # 阿里云语音
