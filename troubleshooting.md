@@ -21,13 +21,16 @@
 镜像安装遇到问题，请先看文档，再到 [论坛](http://bbs.hahack.com) 和 [issue](http://github.com/wzpan/dingdang-robot/issues) 上找是否有类似问题，如果没有找到，再到群里提问。
 
 手动安装遇到问题，同样按照上述思路先找答案，也可以观看手动安装视频检视下自己漏了什么。
-
   - 视频地址：http://v.youku.com/v_show/id_XMzA5NjY1OTU0MA==.html?spm=a2h3j.8428770.3416059.1
   - 密码：dingdang123
 
 * 能跟我解释下整个工程的代码吗？
 
 你既然都关心起代码实现了，自行阅读也不困难啊。如果你写了源码分析，欢迎发到论坛分享给其他人。
+
+* 我不懂 Python 啊，怎么才能看懂并修改你的代码？
+
+学习 Python 。
 
 ## 启动报错
 
