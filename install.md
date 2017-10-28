@@ -63,6 +63,11 @@ watch -n 5 pkill -USR1 ^dd$  # 可能会需要root权限
 
 > 注意：为了照顾主要的树莓派用户，下面提及用户目录都是 /home/pi 。如果你是在其他系统下安装，那么用户目录就应该改成你对应的目录。例如 /home/myname 。
 
+为了方便不爱认真看文档的朋友，我也提供了在 Raspbian Stretch 上一步步手动安装叮当的全过程。
+
+* 视频地址：http://v.youku.com/v_show/id_XMzA5NjY1OTU0MA==.html?spm=a2h3j.8428770.3416059.1
+* 密码：dingdang123
+
 ### 安装 Raspbian 
 
 使用上面介绍的类似方式，到 http://downloads.raspberrypi.org/raspbian_latest 下载最新的 Raspbian 系统，刷入 SD 卡中。
