@@ -16,7 +16,7 @@
 
 * 能手把手教我怎么安装吗？
 
-不能。作者比牛仔还忙。
+不能。作者比牛仔还忙，不能保证很快响应你的问题。
 
 镜像安装遇到问题，请先看文档，再到 [论坛](http://bbs.hahack.com) 和 [issue](http://github.com/wzpan/dingdang-robot/issues) 上找是否有类似问题，如果没有找到，再到群里提问。
 
