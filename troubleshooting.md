@@ -255,3 +255,14 @@ data = stream.read(CHUNK)
 * 叮当的唤醒词误判率很高。
 
 答：使用长一点的唤醒词可以减少误判。例如，我亲测 PocketSphinx + 唤醒词 “HEYDINGDANG” 的误判率就比较低。另外，如果使用 ReSpeaker 2-Mics Pi HAT开发板，可以利用开发板上的开关，在不需要交互时临时禁用麦克风。方法见 [ReSpeaker-Switcher](https://github.com/wzpan/ReSpeaker-Switcher)。
+
+* PocketSphinx 和 snowboy 该选哪个？
+
+PocketSphinx 是基于统计模型生成唤醒词的language model的。lmtool 已经预先训练好了这个统计模型，可以将任一给出的单词得到 languamodel 。好处是不用训练，坏处是对中文支持不好，因为预训练的模型是针对英文的。对于很多中文单词，如果发音习惯和英文不同，则识别效果会大打折扣。例如 “小白”（xiaobai），得到的 language model 的英文发音其实是 "交贝"（ZIAO BAY） 。也有些词，例如 “叮当” ，得到的 language model 的英文发音 （DING DUNG） 中英文类似，识别效果也比较不错，这也是取名叮当的重要原因; 
+
+snowboy 则是基于平均语音模型来做识别的，越多人训练同个唤醒词，识别效果越好，误识别率越低。优点是语言无关。缺点是唤醒词需要多一点人贡献语音，才会得到比较平均的声学模型。否则识别的准确率和误识别率都会比较不理想。
+
+综上所述，个人建议：
+
+1. 如果你想的唤醒词中英文发音都相似，那么推荐使用 PocketSphinx ；
+2. 如果唤醒次中英文发音差别较大，则建议使用 snowboy ，同时建议尽可能让多一点人贡献声音，参与训练。
