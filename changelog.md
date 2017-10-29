@@ -38,7 +38,7 @@
 - [BaiduFM](BaiduFM) 百度FM音乐播放插件
 - [Dictionary](Dictionary) 成语词典插件
 
-### 感谢（排名不分先后）
+### 感谢代码贡献者（排名不分先后）
 
 @musistudio 、@kira8565 、@bubble6 、@Deschanel 、@yunxiyinzhe 、@GoldJohnKing、@BeLittleYang 
 
