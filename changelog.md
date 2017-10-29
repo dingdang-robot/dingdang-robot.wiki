@@ -22,7 +22,7 @@
 - 增加 Emotibot 机器人，并作为默认开启的聊天机器人（[a0cd5a9](https://github.com/wzpan/dingdang-robot/commit/a0cd5a969fc58e70403eb357f6fedf2234320d12)）；
 - 增加 HomeAssistant 插件（[d1a34bc](https://github.com/wzpan/dingdang-robot/commit/d1a34bcb2b970463b3b949b0097989f9e2aec726)）；
 - 增加任务提醒功能（[77a71e4](https://github.com/wzpan/dingdang-robot/commit/77a71e415027a5c13794b611c511de056126796e)）；
-- 增加多轮对话和闲聊插件（[b3250cc4](https://github.com/wzpan/dingdang-robot/commit/b3250cc40a27d527628df370dcd2fe94ca8178a9)，[7ceacd5](https://github.com/wzpan/dingdang-robot/commit/7ceacd5abe86f3cbd47e57651549d3807acb3f1c)，）；
+- 增加多轮对话和闲聊插件（[b3250cc4](https://github.com/wzpan/dingdang-robot/commit/b3250cc40a27d527628df370dcd2fe94ca8178a9)，[7ceacd5](https://github.com/wzpan/dingdang-robot/commit/7ceacd5abe86f3cbd47e57651549d3807acb3f1c)）；
 - 增加 Google-TTS，支持粤语发音（[899a8d3](https://github.com/wzpan/dingdang-robot/commit/899a8d34ef0b85d8604b572304e241c2e93d79b4)，[a5a0e63](https://github.com/wzpan/dingdang-robot/commit/a5a0e63d48da3c9386230d186c3892494f27bf7b)）；
 - 增加 `wechat_echo` 选项，支持将微信语音解析成指令（只支持百度stt）（[115e3fd](https://github.com/wzpan/dingdang-robot/commit/115e3fde2e4796e3c114f7340c12825102f9ecf7)）。
 - 支持 USB 摄像头（[3717eb4](https://github.com/wzpan/dingdang-robot/commit/3717eb40e62e542ef7534761210e89fd3cea9534)）。
