@@ -46,7 +46,7 @@
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [dingdang-2017-10-29.img.gz](https://share.weiyun.com/e51d8117d91ffba114a8c05f9faad993) | [0.2.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.2.0) | 737bfb20c742605b81d1d85f2017bbc9 | [备选百度云下载地址](#) （密码：） |
+| [dingdang-2017-10-29.img.gz](https://share.weiyun.com/e51d8117d91ffba114a8c05f9faad993) | [0.2.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.2.0) | 737bfb20c742605b81d1d85f2017bbc9 | [备选百度云下载地址](https://pan.baidu.com/s/1eRJtuqY) （密码：as1a） |
 
 ## dingdang-2017-8-13
 
