@@ -12,13 +12,41 @@
 
 ## dingdang-2017-10-29
 
-coming-soon
+本次版本为预览版。不带 respeaker 驱动。
 
-本次发布版本为预览版。
+### 新特性
+
+- 基于目前最新的 Raspbian Stretch 系统；
+- 新的自启动方式，无论是 ssh 进系统，还是直接使用系统，均可以在终端中执行 `tmux attach` 命令切换到运行中的 dingdang-robot 的任务；
+- 增加科大讯飞和阿里的语音识别和合成（[e3e742a](https://github.com/wzpan/dingdang-robot/commit/e3e742a621ace8588a139649e706e678aae586ea), [8a7e7f6](https://github.com/wzpan/dingdang-robot/commit/8a7e7f6a37912492719f571635cdaef274404c9d)）。默认使用科大讯飞的语音；
+- 增加 Emotibot 机器人，并作为默认开启的聊天机器人（[a0cd5a9](https://github.com/wzpan/dingdang-robot/commit/a0cd5a969fc58e70403eb357f6fedf2234320d12)）；
+- 增加 HomeAssistant 插件（[d1a34bc](https://github.com/wzpan/dingdang-robot/commit/d1a34bcb2b970463b3b949b0097989f9e2aec726)）；
+- 增加任务提醒功能（[77a71e4](https://github.com/wzpan/dingdang-robot/commit/77a71e415027a5c13794b611c511de056126796e)）；
+- 增加多轮对话和闲聊插件（[b3250cc4](https://github.com/wzpan/dingdang-robot/commit/b3250cc40a27d527628df370dcd2fe94ca8178a9)，[7ceacd5](https://github.com/wzpan/dingdang-robot/commit/7ceacd5abe86f3cbd47e57651549d3807acb3f1c)，）；
+- 增加 Google-TTS，支持粤语发音（[899a8d3](https://github.com/wzpan/dingdang-robot/commit/899a8d34ef0b85d8604b572304e241c2e93d79b4)，[a5a0e63](https://github.com/wzpan/dingdang-robot/commit/a5a0e63d48da3c9386230d186c3892494f27bf7b)）；
+- 增加 `wechat_echo` 选项，支持将微信语音解析成指令（只支持百度stt）（[115e3fd](https://github.com/wzpan/dingdang-robot/commit/115e3fde2e4796e3c114f7340c12825102f9ecf7)）。
+- 支持 USB 摄像头（[3717eb4](https://github.com/wzpan/dingdang-robot/commit/3717eb40e62e542ef7534761210e89fd3cea9534)）。
+
+### 新增第三方插件
+
+- [WOL](WOL) 通过WOL(Wake On Lan)实现语音开机
+- [EmailMyPC](EmailMyPC) 以邮件方式实现语音操控电脑
+- [ToDo](ToDo) 简单的备忘插件
+- [RaspberryPiStatus](RaspberryPiStatus) 简单的树莓派状态查询插件
+- [HeadlineNews](HeadlineNews) 新闻头条播报插件
+- [Direction](Direction) 出行路线规划插件
+- [BaiduFM](BaiduFM) 百度FM音乐播放插件
+- [Dictionary](Dictionary) 成语词典插件
+
+### 感谢（排名不分先后）
+
+@musistudio 、@kira8565 、@bubble6 、@Deschanel 、@yunxiyinzhe 、@GoldJohnKing、@BeLittleYang 
+
+### 下载信息
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [dingdang-2017-10-29.img.gz](#) | [0.2.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.2.0) | 737bfb20c742605b81d1d85f2017bbc9 | [备选百度云下载地址](#) （密码：） |
+| [dingdang-2017-10-29.img.gz](https://share.weiyun.com/e51d8117d91ffba114a8c05f9faad993) | [0.2.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.2.0) | 737bfb20c742605b81d1d85f2017bbc9 | [备选百度云下载地址](#) （密码：） |
 
 ## dingdang-2017-8-13
 
