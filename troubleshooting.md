@@ -250,6 +250,8 @@ data = stream.read(CHUNK)
 
 这个问题是因为老版本的 PyAudio 并没有 exception_on_overflow 参数导致。
 
+如果没有解决问题，试试将 [dingdang/client/mic.py 第272行](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L272) 附近的 CHUNK 的值设大一点，例如 4096 ，看看能否解决问题。
+
 当使用较差的麦克风时，麦克风听到的声音小，容易判断为没说话而过快结束聆听。可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L305) 里的 0.8 这个值设置改小一些，使结束聆听的条件变得更苛刻一点，从而延长聆听时间。如果没有这个问题，则不建议修改本值，以避免说完话后还要等一段时间才能结束聆听。
 
 如果换了各种值都还不行，说明麦克风质量太差。建议更换为阵列麦克风。
