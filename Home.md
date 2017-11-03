@@ -15,3 +15,5 @@ Welcome to the dingdang wiki!
   - [叮当：一个开源的中文智能音箱项目](http://www.hahack.com/codes/dingdang-robot-intro/)
   - [手把手教你编写叮当机器人插件](http://www.hahack.com/codes/how-to-write-dingdang-plugin/)
 * [捐赠信息](donate-list)
+
+<%= octicon "heart" %>
