@@ -16,4 +16,4 @@ Welcome to the dingdang wiki!
   - [手把手教你编写叮当机器人插件](http://www.hahack.com/codes/how-to-write-dingdang-plugin/)
 * [捐赠信息](donate-list)
 
-<%= octicon "heart" %>
+{% octicon desktop-download %}
