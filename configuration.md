@@ -426,17 +426,7 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 
 ## 设置开机启动
 
-如果希望开机启动叮当，可以参考 [小技巧：设置开机启动](http://bbs.hahack.com/t/topic/43) ：
-
-对于使用 ReSpeaker 2 Mic HAT 的用户，如果遇到重启后音量为 0 的问题，可以在设置好音量后先执行 `sudo alsactl --file=asound.state store` 命令，保存音量设置。然后把启动脚本改为：
-
-``` sh
-#!/bin/bash
-sleep 5
-alsactl --file=/home/pi/asound.state restore
-sleep 1
-sudo python /home/pi/dingdang/dingdang.py &
-```
+如果希望开机启动叮当，可以参考 [小技巧：设置开机启动](http://bbs.hahack.com/t/topic/43)。
 
 3. 之后在 /home/pi/.config 下找到 autostart 的文件夹。在该文件夹下创建一个空文件，文件名自拟，后缀必须是desktop，如：dingdang.desktop。
 
