@@ -428,25 +428,6 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 
 如果希望开机启动叮当，可以参考 [小技巧：设置开机启动](http://bbs.hahack.com/t/topic/43)。
 
-3. 之后在 /home/pi/.config 下找到 autostart 的文件夹。在该文件夹下创建一个空文件，文件名自拟，后缀必须是desktop，如：dingdang.desktop。
-
-用编辑器打开该文件，修改文件内容如下并保存：
-
-```
-[Desktop Entry]
-Name=Dingdang
-Comment=Dingdang Robot
-Exec=sh /home/pi/dingdang.sh
-Icon=/home/pi/python_games/4row_black.png
-Terminal=false
-MultipleArgs=false
-Type=Application
-Categories=Application;Development;
-StartupNotify=true
-```
-
-`Name`、`Comment`、`Icon` 可以自定，分别表示启动项的名称、备注和图标。`Exec` 表示调用的指令，和在终端输入运行脚本的指令格式一致。
-
 启动后如需登录微信，可以使用 [SendQR](https://github.com/wzpan/dingdang-robot/wiki/plugins#sendqr) 插件，叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码。也可以使用 @hhao 贡献的 [webserver](https://github.com/dingdang-robot/dingdang-contrib/blob/master/WebServer.py) 插件，叫叮当 “启动Web服务器”，然后访问 http://叮当的ip:8080， 里头找到 wxqr.png ，再拿手机扫码。
 
 如果希望开机自启前自动升级叮当，可以参考 [#47 关于叮当开机自启前增加自动升级的建议](https://github.com/wzpan/dingdang-robot/issues/47) 给出的方案。
