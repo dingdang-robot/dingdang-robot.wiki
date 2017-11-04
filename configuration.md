@@ -430,8 +430,6 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 
 启动后如需登录微信，可以使用 [SendQR](https://github.com/wzpan/dingdang-robot/wiki/plugins#sendqr) 插件，叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码。也可以使用 @hhao 贡献的 [webserver](https://github.com/dingdang-robot/dingdang-contrib/blob/master/WebServer.py) 插件，叫叮当 “启动Web服务器”，然后访问 http://叮当的ip:8080， 里头找到 wxqr.png ，再拿手机扫码。
 
-如果希望开机自启前自动升级叮当，可以参考 [#47 关于叮当开机自启前增加自动升级的建议](https://github.com/wzpan/dingdang-robot/issues/47) 给出的方案。
-
 ## 其他常见问题
 
 请参见 [常见问题自助](https://github.com/wzpan/dingdang-robot/wiki/troubleshooting)
