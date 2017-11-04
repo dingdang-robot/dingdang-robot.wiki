@@ -426,31 +426,7 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 
 ## 设置开机启动
 
-如果希望开机启动叮当，可以这么做：
-
-1. 创建 /home/pi/.dingdang 到 /root/.dingdang 的软链接：
-
-``` sh
-ln -s /home/pi/.dingdang /root/
-```
-
-如果有使用 TaskWarrior 日程提醒，也把日程文件 .taskrc 软链接到 /root 里头：
-
-``` sh
-sudo ln -s /home/pi/.taskrc /root/.taskrc
-```
-
-2. 在 /home/pi 目录下新建一个启动脚本 dingdang.sh ，内容为：
-
-``` sh
-#!/bin/bash
-sleep 5
-sudo python /home/pi/dingdang/dingdang.py &
-```
-
-带上 `sleep 5` 是为了确保 alsa 加载完成后才启动叮当，避免启动后没有语音提示。
-
-为了使叮当的重新启动插件可用（重新启动插件要求root权限），在执行时加了 `sudo`。如果希望叮当在开机时在终端中启动，可以修改执行命令为：`sudo lxterminal -e "python /home/pi/dingdang/dingdang.py"`。
+如果希望开机启动叮当，可以参考 [小技巧：设置开机启动](http://bbs.hahack.com/t/topic/43) ：
 
 对于使用 ReSpeaker 2 Mic HAT 的用户，如果遇到重启后音量为 0 的问题，可以在设置好音量后先执行 `sudo alsactl --file=asound.state store` 命令，保存音量设置。然后把启动脚本改为：
 
