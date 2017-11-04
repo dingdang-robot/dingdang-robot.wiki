@@ -13,7 +13,7 @@ rm /home/pi/.asoundrc
 ## 安装驱动
 
 ``` sh
-git clone https://github.com/respeaker/seeed-voicecard
+git clone https://github.com/respeaker/seeed-voicecard.git
 cd seeed-voicecard
 sudo ./install.sh
 reboot
