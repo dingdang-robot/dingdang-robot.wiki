@@ -3,6 +3,7 @@ Welcome to the dingdang wiki!
 * [安装](install)
 * [配置](configuration)
 * [常见问题](troubleshooting)
+* [实用技巧](http://bbs.hahack.com/search?q=%E5%B0%8F%E6%8A%80%E5%B7%A7)
 * [硬件选购建议](hardware-choices)
 * [Change Log](changelog)
 * [官方插件](plugins)
