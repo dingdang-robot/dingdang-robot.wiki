@@ -10,6 +10,21 @@
 
 镜像安装完成后，务必遵循 [安装后续](https://github.com/wzpan/dingdang-robot/wiki/install#%E5%AE%89%E8%A3%85%E5%90%8E%E7%BB%AD) ，完成配置，并升级一下叮当和插件才使用。
 
+## dingdang-respeaker-2017-11-06
+
+- 在 dingdang-2017-10-29 的基础上，加入 ReSpeaker 2mic 和 4mic 的驱动（没有 ReSpeaker 开发板的朋友请下载 [dingdang-2017-10-29](#dingdang-2017-10-29) 版本镜像）；
+- 将默认 STT 引擎改回 baidu-stt ，以避免因为中转服务器不可用导致 STT 失败的问题；
+- 提供一键切换驱动脚本，可以在 2mic/4mic 间切换。使用方法为：
+
+``` sh
+cd $HOME
+sudo ./switch.sh 型号  # 型号可以是 2mic 或 4mic
+```
+
+|  镜像  |  对应版本  | md5 值 | 说明 |
+| ------ | --------- | ---- |  ---- |
+| [dingdang-respeaker-2017-11-06.img.gz](https://share.weiyun.com/efc7d7973cd07f04b90d2f3456799d6f) |  | 32ed3102bfa8f2308c56a42acb6693ac | [备选百度云下载地址](https://pan.baidu.com/s/1kVACxmv) （密码：r3n6） |
+
 ## dingdang-2017-10-29
 
 本次版本为预览版。不带 respeaker 驱动。
