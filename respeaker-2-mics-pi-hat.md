@@ -62,6 +62,27 @@ sudo alsactl --file=asound.state store
 sudo cp asound.state /var/lib/alsa/
 ```
 
+如果安装完后 arecord、aplay 不能正常使用，可以编写如下的 `.asoundrc` 文件：
+
+```
+pcm.!default {
+        type asym
+        playback.pcm {
+            type plug
+            slave.pcm "hw:1,0"
+        }
+        capture.pcm {
+            type plug
+            slave.pcm "hw:1,0"
+        }
+}
+
+ctl.!default {
+        type hw
+        card 0
+}
+```
+
 
 ## 其他技巧
 
