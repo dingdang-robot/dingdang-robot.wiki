@@ -58,6 +58,7 @@ do_not_bother:
 # baidu-tts     - 百度语音识别
 # iflytek-tts   - 讯飞语音合成
 # ali-tts       - 阿里语音合成
+# google-tts    - 谷歌语音合成
 tts_engine: ali-tts
 
 # STT 服务配置
@@ -66,6 +67,7 @@ tts_engine: ali-tts
 # baidu-stt     - 百度在线语音识别
 # iflytek-stt   - 讯飞语音识别
 # ali-stt       - 阿里语音识别
+# google-stt    - 谷歌语音合成
 stt_engine: ali-stt
 
 # 离线唤醒 SST 引擎
@@ -110,6 +112,20 @@ ali_yuyin:
     ak_id: '填写你的阿里云应用的AcessKey ID'
     ak_secret: '填写你的阿里云应用的AcessKey Secret'
     voice_name: 'xiaoyun' #xiaoyun为女生，xiaogang为男生
+
+# 谷歌语音
+# api_key 的获取方式：
+# 1. Join the Chromium Dev group:
+#     https://groups.google.com/a/chromium.org/forum/?fromgroups#!forum/chromium-dev
+# 2. Create a project through the Google Developers console:
+#     https://console.developers.google.com/project
+# 3. Select your project. In the sidebar, navigate to "APIs & Auth." Activate
+#     the Speech API.
+# 4. Under "APIs & Auth," navigate to "Credentials." Create a new key for
+#     public API access.
+google_yuyin:
+    language: 'zh-CN'
+    api_key: ''
 
 # 聊天机器人
 # 可选值：
