@@ -9,6 +9,7 @@
 * [讯飞语音合成音色修改](#讯飞语音合成音色修改)
 * [网易邮箱说明](#网易邮箱说明)
 * [设置开机启动](#设置开机启动)
+* [设置摄像头](#设置摄像头)
 * [其他常见问题](#其他常见问题)
 
 ## 配置文件
@@ -167,6 +168,7 @@ camera:
     count_down: 3           # 倒计时（秒），仅当开启倒计时时有效
     sendToUser: true        # 拍完照是否发送到邮箱/微信    
     sound: true             # 是否有拍照音效
+    usb_camera: false       # 是否使用USB摄像头（默认是树莓派5MP摄像头）
 
 
 #######################
@@ -447,6 +449,26 @@ http://config.mail.163.com/settings/imap/index.jsp?uid=您的邮箱地址
 如果希望开机启动叮当，可以参考 [小技巧：设置开机启动](http://bbs.hahack.com/t/topic/43)。
 
 启动后如需登录微信，可以使用 [SendQR](https://github.com/wzpan/dingdang-robot/wiki/plugins#sendqr) 插件，叫叮当“发送微信二维码”，将发送二维码图片到您邮箱用，再拿手机扫码。也可以使用 @hhao 贡献的 [webserver](https://github.com/dingdang-robot/dingdang-contrib/blob/master/WebServer.py) 插件，叫叮当 “启动Web服务器”，然后访问 http://叮当的ip:8080， 里头找到 wxqr.png ，再拿手机扫码。
+
+## 设置摄像头
+
+叮当支持使用树莓派的 5MP 摄像头（CSI接口）或者普通 USB 摄像头（USB接口）进行拍照。
+
+其中，5MP 摄像头是 Raspbian 系统自带支持的。设置方法可参考[这篇文章](http://shumeipai.nxez.com/2013/10/07/raspberry-pi-to-install-the-camera-module.html)。
+
+对于普通 USB 摄像头，首先需要安装一个 fswebcam 拍摄软件：
+
+``` sh
+sudo apt-get install fswebcam
+```
+
+然后在 ~/.dingdang/profile.yml 中将 `camera` 里的 `usb_camera` 选项打开：
+
+``` yml
+camera:
+    ...
+    usb_camera: true
+```
 
 ## 其他常见问题
 
