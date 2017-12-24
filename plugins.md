@@ -10,6 +10,7 @@
 * [Chatting](#chatting)
 * [Unclear](#unclear)
 * [Hass](#hass)
+* [CleanCache](#cleancache)
 
 ## Echo
 
@@ -203,3 +204,16 @@ switch.pump:
   friendly_name: "浇水"
   dingdang: {"开始浇水":"turn_on", "浇水":"turn_on", "停止浇水":"turn_off", "结束浇水":"turn_off"}  
 ``` 
+
+## CleanCache
+
+用于清除 dingdang 运行时产生的所有临时数据（包括语音缓存数据）
+
+### 触发条件
+
+指令中有关键词 “清除缓存” 或 “清空缓存”
+
+### 示例
+
+- 用户：“清除缓存”
+- 叮当：“缓存目录已清空”
