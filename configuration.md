@@ -98,7 +98,7 @@ baidu_yuyin:
 # api_id 及 api_key 需前往
 # http://aiui.xfyun.cn/webApi
 # 注册获取（注意创建的是WebAPI应用），仅使用语音合成无需注册
-# 然后将主板的ip地址添加进ip白名单（建议使用中转服务器的ip地址）
+# 然后将主板的ip地址添加进ip白名单（建议使用中转服务器的ip地址 101.132.139.80）
 iflytek_yuyin:
     api_id: '填写你的讯飞应用的Api ID'
     api_key: '填写你的讯飞应用的Api Key'  # 没看到这个说明不是注册的WebAPI应用，请改注册个WebAPI应用
