@@ -34,6 +34,11 @@ wechat: true
 # false：执行语音命令（只支持百度STT，其他两种STT识别不准）
 wechat_echo: false
 
+# 除了自己之外，还能响应 echo 指令的好友微信名单
+wechat_echo_text_friends: ['小Q', 'HaHack']
+# 除了自己之外，还能直接播放语音的好友微信名单
+wechat_echo_voice_friends: ['小Q']
+
 # 当有邮件时，是否朗读邮件标题
 read_email_title: true
 
