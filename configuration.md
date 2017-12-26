@@ -35,8 +35,13 @@ wechat: true
 wechat_echo: false
 
 # 除了自己之外，还能响应 echo 指令的好友微信名单
+# 如果填写 ['ALL'] 表示响应所有微信好友
+# 如果填写 [] 表示不响应任何好友
 wechat_echo_text_friends: ['小Q', 'HaHack']
+
 # 除了自己之外，还能直接播放语音的好友微信名单
+# 如果填写 ['ALL'] 表示播放所有微信好友的语音
+# 如果填写 [] 表示不播放任何好友的语音
 wechat_echo_voice_friends: ['小Q']
 
 # 当有邮件时，是否朗读邮件标题
