@@ -155,6 +155,13 @@ emotibot:
     appid: '填写你的 emotibot appid'
     active_mode: true  # 是否主动说更多点话
 
+# 信号灯
+# 将普通led接入树莓派GPIO， 唤醒后常亮，思考及说话时闪亮
+signal_led:
+enable: true
+gpio_mode: "bcm" # "bcm" 或 "board"
+pin: 24 # led 正极接脚， 负极接GND
+
 # 邮箱
 # 如果使用网易邮箱，还需设置允许第三方客户端收发邮件
 email:
