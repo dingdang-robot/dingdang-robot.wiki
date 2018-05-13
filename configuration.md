@@ -155,10 +155,10 @@ emotibot:
     appid: '填写你的 emotibot appid'
     active_mode: true  # 是否主动说更多点话
 
-# 信号灯
+# 信号灯(可选)
 # 将普通led接入树莓派GPIO， 唤醒后常亮，思考及说话时闪亮
 signal_led:
-enable: true
+enable: false
 gpio_mode: "bcm" # "bcm" 或 "board"
 pin: 24 # led 正极接脚， 负极接GND
 
