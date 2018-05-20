@@ -64,6 +64,19 @@ do_not_bother:
     since: 23    # 开始时间
     till: 9      # 结束时间，如果比 since 小表示第二天
 
+# wav声音播放配置
+# 可选值：
+# aplay         - 子进程aplay播放
+# pyaudio       - pyaudio模块播放
+sound_engine: pyaudio
+
+# mp3文件播放配置
+# 可选值：
+# play          - 子进程play播放
+# pygame        - pygame库播放(树莓派python默认自带，推荐配置)
+# vlc           - vlc库播放(短音频可能播放有问题)
+music_engine: pygame
+
 # 语音合成服务配置
 # 可选值：
 # baidu-tts     - 百度语音识别
@@ -114,6 +127,11 @@ iflytek_yuyin:
     api_key: '填写你的讯飞应用的Api Key'  # 没看到这个说明不是注册的WebAPI应用，请改注册个WebAPI应用
     vid: '67100' #语音合成选项： 60120为小桃丸 67100为颖儿 60170为萌小新 更多音色见wiki
     url: 'http://api.musiiot.top/stt.php' # 白名单ip中转服务器（可选）
+    tts:
+        api_id: '***' # 这项不填可以使用上层配置
+        api_key: '**********************'
+        voice_name: xiaoyan
+        proxy: 'http://123.207.49.217:8028'
 
 # 阿里云语音
 # ak_id及ak_secret需前往
