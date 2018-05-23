@@ -92,12 +92,80 @@ Traceback (most recent call last):
 ImportError: cannot import name IncompleteRead
 ```
 
-答：pip 的问题。重装 pip 。例如可以使用 `easy_install` 安装：
+答：新版本的dingdang-robot已取消使用 pip.req 。请先确保已切换到 dingdang-robot/dingdang-robot 仓库：
 
 ``` sh
-sudo apt-get remove python-pip  # 先卸掉原来的 pip
-sudo easy_install pip # 重装 pip
+cd $HOME/dingdang
+git remote -v
 ```
+
+如果结果是：
+
+```
+origin	https://github.com/wzpan/dingdang-robot.git (fetch)
+origin	https://github.com/wzpan/dingdang-robot.git (push)
+```
+
+则需要切仓库：
+
+``` sh
+git remote remove origin
+git remote add origin https://github.com/dingdang-robot/dingdang-robot.git
+```
+
+然后更新一下代码即可：
+
+``` sh
+git pull
+```
+
+* 启动后报如下错误：
+
+
+``` sh
+Traceback (most recent call last):
+  File "dingdang.py", line 178, in <module>
+    app.run()
+  File "dingdang.py", line 124, in run
+    self.mic.say(salutation, cache=True)
+  File "/home/pi/dingdang/client/mic.py", line 335, in say
+    self.speaker.say(phrase, cache)
+  File "/home/pi/dingdang/client/tts.py", line 133, in say
+    tmpfile = self.get_speech(phrase)
+  File "/home/pi/dingdang/client/tts.py", line 313, in get_speech
+    result_info = requests.post(getinfo_url, data=data).json()
+  File "/usr/local/lib/python2.7/dist-packages/requests/models.py", line 892, in json
+    return complexjson.loads(self.text, **kwargs)
+  File "/usr/lib/python2.7/dist-packages/simplejson/__init__.py", line 516, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python2.7/dist-packages/simplejson/decoder.py", line 374, in decode
+    obj, end = self.raw_decode(s)
+  File "/usr/lib/python2.7/dist-packages/simplejson/decoder.py", line 404, in raw_decode
+    return self.scan_once(s, idx=_w(s, idx).end())
+simplejson.scanner.JSONDecodeError: Expecting value: line 2 column 1 (char 2)
+```
+
+新版本的科大讯飞TTS需要额外进行一些配置。见如下 `tts:` 之后的字段：
+
+``` yaml
+# 讯飞语音服务
+# api_id 及 api_key 需前往
+# http://aiui.xfyun.cn/webApi
+# 注册获取（注意创建的是WebAPI应用），仅使用语音合成无需注册
+# 然后将主板的ip地址添加进ip白名单（建议使用中转服务器的ip地址 101.132.139.80）
+iflytek_yuyin:
+    api_id: '填写你的讯飞应用的Api ID'
+    api_key: '填写你的讯飞应用的Api Key'  # 没看到这个说明不是注册的WebAPI应用，请改注册个WebAPI应用
+    vid: '67100' #语音合成选项： 60120为小桃丸 67100为颖儿 60170为萌小新 更多音色见wiki
+    url: 'http://api.musiiot.top/stt.php' # 白名单ip中转服务器（可选）
+    tts:
+        api_id: '***' # 这项不填可以使用上层配置
+        api_key: '**********************'
+        voice_name: xiaoyan
+        proxy: 'http://123.207.49.217:8028' 
+```
+
+如果觉得麻烦，可以改用百度或者阿里的TTS。
 
 * 启动后报如下错误：
 
