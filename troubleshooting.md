@@ -169,9 +169,9 @@ iflytek_yuyin:
 这个问题可能是由于在 root 账号里使用过 dingdang 导致普通用户无法正常读写 log 文件。解决办法是删掉重建：
 
 ``` sh
-rm -rf /home/pi/dingdang/temp
-mkdir /home/pi/dingdang/temp
-touch /home/pi/dingdang/temp/dingdang.log
+rm -rf $HOME/dingdang/temp
+mkdir $HOME/dingdang/temp
+touch $HOME/dingdang/temp/dingdang.log
 ```
 
 * 启动后报如下错误：
