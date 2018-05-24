@@ -92,7 +92,7 @@ Traceback (most recent call last):
 ImportError: cannot import name IncompleteRead
 ```
 
-答：新版本的dingdang-robot已取消使用 pip.req 。请先确保已切换到 dingdang-robot/dingdang-robot 仓库：
+答：新版本的dingdang-robot已取消使用 pip.req 。请先确保已切换到 dingdang-robot/dingdang-robot 仓库。
 
 ``` sh
 cd $HOME/dingdang
@@ -106,17 +106,12 @@ origin	https://github.com/wzpan/dingdang-robot.git (fetch)
 origin	https://github.com/wzpan/dingdang-robot.git (push)
 ```
 
-则需要切仓库：
+则需要切仓库。最直接的切换方法就是删除原有工程重拉：
 
 ``` sh
-git remote remove origin
-git remote add origin https://github.com/dingdang-robot/dingdang-robot.git
-```
-
-然后更新一下代码即可：
-
-``` sh
-git pull
+cd $HOME
+rm -rf dingdang
+git clone https://github.com/dingdang-robot/dingdang-robot.git dingdang
 ```
 
 * 启动后报如下错误：
@@ -166,6 +161,18 @@ iflytek_yuyin:
 ```
 
 如果觉得麻烦，可以改用百度或者阿里的TTS。
+
+* 启动后报如下错误：
+
+![](http://7xj89i.com1.z0.glb.clouddn.com/problem-log.png)
+
+这个问题可能是由于在 root 账号里使用过 dingdang 导致普通用户无法正常读写 log 文件。解决办法是删掉重建：
+
+``` sh
+rm -rf /home/pi/dingdang/temp
+mkdir /home/pi/dingdang/temp
+touch /home/pi/dingdang/temp/dingdang.log
+```
 
 * 启动后报如下错误：
 
