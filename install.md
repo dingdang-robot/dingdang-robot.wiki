@@ -286,6 +286,16 @@ python dingdang.py
 
 然后查看 [安装后续](#安装后续)。
 
+注意：启动时如果遇到这个错误信息，是 PyAudio 的提醒，不影响工作，不用管：
+
+```
+Cannot connect to server socket err = No such file or directory
+Cannot connect to server request channel
+jack server is not running or cannot be started
+```
+
+答：PyAudio 的提醒信息。不影响工作，不用管。
+
 ## 安装后续
 
 1. 让树莓派连接网络及开启 SSH ：参考 [这篇文章](http://shumeipai.nxez.com/2017/09/13/raspberry-pi-network-configuration-before-boot.html) ，让树莓派连接网络并开启 SSH 。
