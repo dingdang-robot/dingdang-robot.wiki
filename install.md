@@ -294,8 +294,6 @@ Cannot connect to server request channel
 jack server is not running or cannot be started
 ```
 
-答：PyAudio 的提醒信息。不影响工作，不用管。
-
 ## 安装后续
 
 1. 让树莓派连接网络及开启 SSH ：参考 [这篇文章](http://shumeipai.nxez.com/2017/09/13/raspberry-pi-network-configuration-before-boot.html) ，让树莓派连接网络并开启 SSH 。
