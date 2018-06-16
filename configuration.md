@@ -177,9 +177,9 @@ emotibot:
 # 信号灯(可选)
 # 将普通led接入树莓派GPIO， 唤醒后常亮，思考及说话时闪亮
 signal_led:
-enable: false
-gpio_mode: "bcm" # "bcm" 或 "board"
-pin: 24 # led 正极接脚， 负极接GND
+    enable: false
+    gpio_mode: "bcm" # "bcm" 或 "board"
+    pin: 24 # led 正极接脚， 负极接GND
 
 # 邮箱
 # 如果使用网易邮箱，还需设置允许第三方客户端收发邮件
