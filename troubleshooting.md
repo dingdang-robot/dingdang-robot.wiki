@@ -69,6 +69,8 @@ IOError: [Errno Invalid input device (no default output device)] -9996
 Cannot connect to server socket err = No such file or directory
 Cannot connect to server request channel
 jack server is not running or cannot be started
+JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
 ```
 
 答：PyAudio 的提醒信息。不影响工作，不用管。
