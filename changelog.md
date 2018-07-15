@@ -10,6 +10,35 @@
 
 镜像安装完成后，务必遵循 [安装后续](https://github.com/wzpan/dingdang-robot/wiki/install#%E5%AE%89%E8%A3%85%E5%90%8E%E7%BB%AD) ，完成配置，并升级一下叮当和插件才使用。
 
+## dingdang-2018-07-16
+
+### 主要改动
+
+- 升级固件版本到 4.14.54 ，解决树莓派 3B+ 的启动问题；
+- 默认语音服务改为百度；
+- 仓库地址迁移至 dingdang-robot 组织；
+- 默认启动方式不自动检查更新，加快启动速度；
+- 加入语音缓存功能，优化响应时间；
+- 微信可以响应语音文件传输助手的消息。
+
+### 新增第三方插件
+
+- [DHT11](https://github.com/dingdang-robot/dingdang-contrib/wiki/dht11) DHT11插件；
+- [YouDaoFanYi](https://github.com/dingdang-robot/dingdang-contrib/wiki/YouDaoFanYi) 有道翻译插件
+- [Halt](https://github.com/dingdang-robot/dingdang-contrib/wiki/halt) 关闭操作系统插件（root用户）
+- [RoadCondition](https://github.com/dingdang-robot/dingdang-contrib/wiki/RoadCondition) 路况查询插件
+- [Lamp](https://github.com/dingdang-robot/dingdang-contrib/wiki/lamp) 台灯控制插件
+
+### 感谢代码贡献者（排名不分先后）
+
+@helloyinwei 、@olive900 、@qchaol 、@spendist 、@shark526 、@lijianfex 、@chenchuanlong 、@bertsir 、@cloudswave 、@mcxr4299 、@Weber Yu 、@licshire 、@cclauss 
+
+### 下载信息
+
+|  镜像  |  对应版本  | md5 值 | 说明 |
+| ------ | --------- | ---- |  ---- |
+| [dingdang-2018-07-16.img.gz](#) | [0.3.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.3.0) | ac542ad5c9992730875cd1a20b5ff949 | [备选百度云下载地址](#) （密码：coming soon） |
+
 ## dingdang-respeaker-2017-11-06
 
 - 在 dingdang-2017-10-29 的基础上，加入 ReSpeaker 2mic 和 4mic 的驱动（没有 ReSpeaker 开发板的朋友请下载 [dingdang-2017-10-29](#dingdang-2017-10-29) 版本镜像）；
@@ -26,8 +55,6 @@ sudo ./switch.sh 型号  # 型号可以是 2mic 或 4mic
 | [dingdang-respeaker-2017-11-06.img.gz](https://share.weiyun.com/efc7d7973cd07f04b90d2f3456799d6f) |  32ed3102bfa8f2308c56a42acb6693ac | [备选百度云下载地址](https://pan.baidu.com/s/1kVACxmv) （密码：r3n6） |
 
 ## dingdang-2017-10-29
-
-本次版本为预览版。不带 respeaker 驱动。
 
 ### 新特性
 
