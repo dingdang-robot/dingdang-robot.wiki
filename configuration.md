@@ -68,14 +68,14 @@ do_not_bother:
 # 可选值：
 # aplay         - 子进程aplay播放
 # pyaudio       - pyaudio模块播放
-sound_engine: pyaudio
+sound_engine: aplay
 
 # mp3文件播放配置
 # 可选值：
 # play          - 子进程play播放
 # pygame        - pygame库播放(树莓派python默认自带，推荐配置)
 # vlc           - vlc库播放(短音频可能播放有问题)
-music_engine: pygame
+music_engine: play
 
 # 语音合成服务配置
 # 可选值：
@@ -83,7 +83,7 @@ music_engine: pygame
 # iflytek-tts   - 讯飞语音合成
 # ali-tts       - 阿里语音合成
 # google-tts    - 谷歌语音合成
-tts_engine: ali-tts
+tts_engine: baidu-tts
 
 # STT 服务配置
 # 可选值：
@@ -92,7 +92,7 @@ tts_engine: ali-tts
 # iflytek-stt   - 讯飞语音识别
 # ali-stt       - 阿里语音识别
 # google-stt    - 谷歌语音合成
-stt_engine: ali-stt
+stt_engine: baidu-stt
 
 # 离线唤醒 SST 引擎
 # 可选值：
