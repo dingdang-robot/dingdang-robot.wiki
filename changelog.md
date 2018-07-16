@@ -39,7 +39,7 @@
 
 |  镜像  |  对应版本  | md5 值 | 说明 |
 | ------ | --------- | ---- |  ---- |
-| [dingdang-2018-07-16.img.gz](#) | [0.3.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.3.0) | ac542ad5c9992730875cd1a20b5ff949 | [备选百度云下载地址](#) （密码：coming soon） |
+| [dingdang-2018-07-16.img.gz](https://share.weiyun.com/5PamK9r) | [0.3.0](https://github.com/wzpan/dingdang-robot/releases/tag/v0.3.0) | ac542ad5c9992730875cd1a20b5ff949 | [备选百度云下载地址](#) （密码：coming soon） |
 
 ## dingdang-respeaker-2017-11-06
 
