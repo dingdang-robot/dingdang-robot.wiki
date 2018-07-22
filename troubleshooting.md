@@ -279,7 +279,10 @@ git commit
 
 * 开启微信接入功能后，Ctrl-C 关闭不了叮当，怎么办？
 
-答：Ctrl-C 关闭不了是微信接入模块 wxbot 的问题。解决办法是 Ctrl-Z 退出当前会话，然后执行如下命令：
+答：Ctrl-C 关闭不了是微信接入模块 wxbot 的问题。解决办法有两种：
+
+1. Ctrl-4 退出。
+2. Ctrl-Z 退出当前会话，然后执行如下命令：
 
 ``` sh
 ps auwx | grep dingdang  # 查看dingdang的PID号
