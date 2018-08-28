@@ -10,7 +10,7 @@
 
 推荐使用镜像安装的方式，像安装 Raspbian 系统一样，安装完后，只需要少量的配置即可立即使用叮当机器人。
 
-* [下载地址](https://github.com/wzpan/dingdang-robot/wiki/changelog)
+* [下载地址](https://github.com/dingdang-robot/dingdang-robot/wiki/changelog)
 
 下载下来是一个 .gzip 压缩文件。建议先使用 `md5sum` 命令或其他 MD5 校验工具校验镜像的 MD5 值是否和下载页中的 MD5 值一致。
 
@@ -93,14 +93,14 @@ sudo apt-get install emacs git-core python-dev bison libasound2-dev libportaudio
 sudo easy_install pip
 ```
 
-之后[配置下你的麦克风和音响](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E9%BA%A6%E5%85%8B%E9%A3%8E)确保能正常工作。
+之后[配置下你的麦克风和音响](https://github.com/dingdang-robot/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E9%BA%A6%E5%85%8B%E9%A3%8E)确保能正常工作。
 
 ### 安装叮当
 
 把 dingdang-robot 项目拉取下来：
 
 ``` sh
-git clone https://github.com/wzpan/dingdang-robot.git dingdang
+git clone https://github.com/dingdang-robot/dingdang-robot.git dingdang
 cd dingdang
 ```
 
@@ -123,7 +123,7 @@ sudo pip install -r client/requirements.txt
 mkdir /home/pi/.dingdang
 ```
 
-将 [叮当配置文件](https://github.com/wzpan/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 /home/pi/.dingdang/profile.yml 。
+将 [叮当配置文件](https://github.com/dingdang-robot/dingdang-robot/wiki/configuration#%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6) 的内容拷贝下来保存为 /home/pi/.dingdang/profile.yml 。
 
 ### 安装 Sox
 
@@ -273,7 +273,7 @@ sudo cp ../../bin/phonetisaurus-g2p /usr/local/bin/phonetisaurus-g2p
 
 ### 配置叮当
 
-根据你的实际情况和需求[配置叮当](https://github.com/wzpan/dingdang-robot/wiki/configuration) 。
+根据你的实际情况和需求[配置叮当](https://github.com/dingdang-robot/dingdang-robot/wiki/configuration) 。
 
 ### 运行叮当
 
@@ -299,7 +299,7 @@ jack server is not running or cannot be started
 1. 让树莓派连接网络及开启 SSH ：参考 [这篇文章](http://shumeipai.nxez.com/2017/09/13/raspberry-pi-network-configuration-before-boot.html) ，让树莓派连接网络并开启 SSH 。
 
 2. 终端执行 `raspi-config` 进入树莓派命令，进入 Advanced Options ，开启 Expand File System，扩展您的 Micro-SD 卡空间（否则刷完只有 8G 容量）。使用 Respeaker 2-Mics Pi HAT 的用户，还推荐进入 Interfacing Options ，开启 SPI ，以支持控制 LED 灯。
-3. 参考 [配置](https://github.com/wzpan/dingdang-robot/wiki/configuration) 一节，完成配置。
+3. 参考 [配置](https://github.com/dingdang-robot/dingdang-robot/wiki/configuration) 一节，完成配置。
 4. 进入 dingdang 的目录，更新一下 dingdang ：
 
 ``` sh
