@@ -370,6 +370,8 @@ ROBOT
 * 把得到的 `.dic` 文件和 `.lm` 文件分别重命名为 `dictionary` 和 `languagemodel`，替换 /home/pi/.dingdang/vocabularies/pocketsphinx-vocabulary/keyword 下的同名文件。
 * 重新运行 dingdang ，看看新的唤醒词灵敏度如何。如果不理想，换成别的唤醒词。
 
+有用户反馈越多词加入训练越好，见[叮当--中文对话机器人开源项目基于 PocketSphinx离线引擎的语音唤醒优化](https://blog.csdn.net/lhj_168/article/details/80517373) 。
+
 ### 如果使用的是 snowboy
 
 * 到 https://snowboy.kitt.ai/ ，训练你自己的模型；
