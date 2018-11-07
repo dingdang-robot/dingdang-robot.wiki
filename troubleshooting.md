@@ -338,7 +338,7 @@ data = stream.read(CHUNK)
 
 * 拍了照，微信发不出照片。
 
-见 [wxbot](https://github.com/liuwons/wxBot/issues/146) 的这个 issue ，修改一下接口域名即可。
+见 wxbot 的[这个 issue](https://github.com/liuwons/wxBot/issues/146)，修改一下接口域名即可。
 
 * 叮当结束主动聆听很慢。
 
