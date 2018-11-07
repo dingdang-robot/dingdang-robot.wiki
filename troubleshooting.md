@@ -336,6 +336,10 @@ data = stream.read(CHUNK)
 
 如果换了各种值都还不行，说明麦克风质量太差。建议更换为阵列麦克风。
 
+* 拍了照，微信发不出照片。
+
+见 [wxbot](https://github.com/liuwons/wxBot/issues/146) 的这个 issue ，修改一下接口域名即可。
+
 * 叮当结束主动聆听很慢。
 
 可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L305) 里的 0.8 这个值设置改大一些，使结束聆听的条件变得更容易一点，从而缩短聆听时间。
