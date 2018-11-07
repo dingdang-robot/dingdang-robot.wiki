@@ -340,6 +340,11 @@ data = stream.read(CHUNK)
 
 见 wxbot 的[这个 issue](https://github.com/liuwons/wxBot/issues/146)，修改一下接口域名即可。
 
+简单来讲：
+
+1. 登录网页版微信，发张图片，抓下请求看下什么域名；
+2. 改 wxbot.py 第 [1029行](https://github.com/dingdang-robot/dingdang-robot/blob/master/client/wxbot.py#L1029) 处左右的域名。
+
 * 叮当结束主动聆听很慢。
 
 可以试试将 [dingdang/client/mic.py](https://github.com/wzpan/dingdang-robot/blob/master/client/mic.py#L305) 里的 0.8 这个值设置改大一些，使结束聆听的条件变得更容易一点，从而缩短聆听时间。
