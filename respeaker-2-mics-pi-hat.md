@@ -14,7 +14,7 @@ rm /home/pi/.asoundrc
 
 ``` sh
 git clone https://github.com/respeaker/seeed-voicecard.git
-cd seeed-voicecard 2-mic
+cd seeed-voicecard
 sudo ./install.sh
 reboot
 ```
