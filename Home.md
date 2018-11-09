@@ -12,7 +12,7 @@ Welcome to the dingdang wiki!
 * [dingdang 镜像与 Raspbian 系统的区别](different-with-raspbian)
 * [演示视频](demo)
 * 外设配置教程
-  - [ReSpeaker 2-Mics Pi HAT](https://github.com/wzpan/dingdang-robot/wiki/respeaker-2-mics-pi-hat)
+  - [ReSpeaker 2-Mics Pi HAT](https://github.com/dingdang-robot/dingdang-robot/wiki/respeaker-2-mics-pi-hat)
 * 相关教程及文章
   - [叮当：一个开源的中文智能音箱项目](http://www.hahack.com/codes/dingdang-robot-intro/)
   - [手把手教你编写叮当机器人插件](http://www.hahack.com/codes/how-to-write-dingdang-plugin/)
