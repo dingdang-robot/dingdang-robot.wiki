@@ -55,7 +55,7 @@
 
 除了麦克风+音箱的外设方案，还可以考虑使用蓝牙耳机。好处是交互范围取决于蓝牙耳机的范围，缺点是配置比较麻烦。
 
-这里提供一篇设置蓝牙耳机的参考教程：<http://youness.net/raspberry-pi/bluetooth-headset-raspberry-pi-3-ad2p-hsp>
+这里提供一篇设置蓝牙耳机的参考教程：<http://youness.net/raspberry-pi/how-to-connect-bluetooth-headset-or-speaker-to-raspberry-pi-3>
 
 ## 内存卡
 
